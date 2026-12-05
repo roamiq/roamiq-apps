@@ -76,7 +76,6 @@ This add-on ships pre-compiled native modules (`.so`) for:
 |----------|--------------------------------|
 | aarch64  | Raspberry Pi 4/5 64-bit, most HA Green/Yellow |
 | amd64    | Intel/AMD 64-bit (HA OS x86)   |
-| armv7    | 32-bit ARM (older Pi / boards) |
 
 The correct binaries are selected automatically at build time from
 `lib/<arch>/` via the `BUILD_ARCH` build-arg — one add-on entry works on all

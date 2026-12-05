@@ -18,6 +18,10 @@ configuration:
       Lab only. Leave empty for the normal Cloud backend. The isolated
       development address requires separately provisioned AI credentials and
       fresh consent. Pairing, backups and the remote tunnel are unchanged.
+  ai_thin_request:
+    name: ROAMiQ AI compact requests
+    description: >-
+      Leave this alone unless ROAMiQ support asks you to change it.
   backup_schedule:
     name: Automatic backups
     description: >-

@@ -1,12 +1,11 @@
 name: ROAMiQ Cloud
-version: 0.6.53
+version: 0.6.56
 slug: roamiq_cloud
 description: Secure remote access for Home Assistant via Cloudflare Tunnel
 url: https://cloud.roamiq.com
 arch:
   - aarch64
   - amd64
-  - armv7
 startup: application
 boot: auto
 init: false
@@ -32,6 +31,7 @@ schema:
   enable_ai_bubble: "bool?"
   enable_ai_pilot: "bool?"
   ai_cloud_base_url: "str?"
+  ai_thin_request: "bool?"
   allow_insecure_cloud_url: "bool?"
 
 hassio_api: true
