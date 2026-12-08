@@ -997,13 +997,13 @@
         </svg>
         <span class="cloud-label">Cloud</span>
       </div>
-      <p class="subtitle">Secure remote access for Home Assistant</p>
+      <p class="subtitle">Secure remote access for your system</p>
     </div>
 
     <div id="state-loading" class="card" role="status" aria-live="polite" style="text-align:center;">
       <div class="big-spinner" style="margin:0 auto 20px;"></div>
       <h2>Loading ROAMiQ Cloud</h2>
-      <p id="status-loading-copy" class="setup-lede">Checking this Home Assistant...</p>
+      <p id="status-loading-copy" class="setup-lede">Checking your system...</p>
       <button type="button" id="status-loading-retry" class="btn btn-primary hidden" onclick="retryInitialStatus()">Try again</button>
     </div>
 
@@ -1015,16 +1015,16 @@
       </nav>
       <div id="setup-panel-host" class="setup-panel-host">
         <div id="state-initial" class="card setup-state-card hidden">
-          <h1>Set up remote access</h1><p class="setup-lede">Reach your Home Assistant securely from anywhere, with no router changes and no port forwarding.</p>
+          <h1>Set up remote access</h1><p class="setup-lede">Reach your system securely from anywhere, with no router changes and no port forwarding.</p>
           <div class="setup-benefits">
             <div class="setup-benefit"><span class="setup-benefit-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/><circle cx="12" cy="12" r="9"/></svg></span>No port forwarding or DDNS</div>
             <div class="setup-benefit"><span class="setup-benefit-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>Encrypted, zero-trust tunnel</div>
-            <div class="setup-benefit"><span class="setup-benefit-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>Open Home Assistant from any device</div>
+            <div class="setup-benefit"><span class="setup-benefit-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>Open your system from any device</div>
           </div>
           <button class="btn btn-primary" id="btn-pair" onclick="beginOnboarding()">Continue</button><div class="setup-time"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg>Takes about a minute. Sign in on the next step.</div>
         </div>
         <div id="state-auth" class="card setup-state-card hidden" data-auth-mode="signin">
-          <p class="setup-context">Connect <strong>this Home Assistant</strong> to your ROAMiQ Cloud account.</p>
+          <p class="setup-context">Connect <strong>this system</strong> to your ROAMiQ Cloud account.</p>
           <div class="setup-auth-tabs" role="tablist" aria-label="Sign in or create account" onkeydown="authTabKeydown(event)"><button class="auth-tab active" role="tab" aria-selected="true" id="tab-signin" onclick="switchAuthTab('signin')">Sign in</button><button class="auth-tab" role="tab" aria-selected="false" tabindex="-1" id="tab-signup" onclick="switchAuthTab('signup')">Create account</button></div>
           <h2 id="auth-title">Sign in</h2>
           <form id="auth-form" onsubmit="submitAuth(event)">
@@ -1045,18 +1045,18 @@
         </div>
         <div id="state-account-review" class="card setup-state-card hidden setup-success"><div class="setup-check-seal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 12.5 5 5 9-10.5"/></svg></div><h2>Account connected</h2><p id="account-review-copy" class="setup-lede">You are signed in to ROAMiQ Cloud.</p><button type="button" class="btn btn-primary" onclick="returnToSetupProgress()">Continue setup</button></div>
         <div id="state-mfa" class="card setup-state-card hidden"><h2>Two-factor authentication</h2><p class="setup-lede">Enter the 6-digit code from your authenticator app.</p><form onsubmit="submitMfaChallenge(event)"><div class="setup-field"><label for="mfa-code">Authentication code</label><input class="setup-input" type="text" id="mfa-code" required pattern="[0-9]{6}" inputmode="numeric" autocomplete="one-time-code" placeholder="000000" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,6)" style="padding:12px 16px;text-align:center;font:24px/1 'SF Mono',monospace;letter-spacing:8px;"></div><div id="mfa-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="submit" class="btn btn-primary" id="btn-mfa-submit">Verify</button><button type="button" class="setup-auth-back" onclick="cancelMfaChallenge()">Back to sign in</button></form></div>
-        <div id="state-email-confirm" class="card setup-state-card hidden"><h2>Confirm your email</h2><p class="setup-lede">We sent a code to <strong id="confirm-email-label"></strong>. Enter it below &mdash; no need to leave Home Assistant.</p><form onsubmit="submitEmailConfirm(event)"><div class="setup-field"><label for="confirm-code">Confirmation code</label><input class="setup-input" type="text" id="confirm-code" required pattern="[0-9]{6,10}" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,10)" style="padding:12px 16px;text-align:center;font:22px/1 'SF Mono',monospace;letter-spacing:6px;"></div><div id="confirm-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><div id="confirm-notice" class="hidden status status-waiting" role="status" style="margin-top:12px;"></div><button type="submit" class="btn btn-primary" id="btn-confirm-submit">Confirm email</button><button type="button" class="setup-auth-back" id="btn-confirm-resend" onclick="resendConfirmCode()">Resend code</button><button type="button" class="setup-auth-back" onclick="backToAuthFromConfirm()">Use a different email</button></form></div>
-        <div id="state-subdomain" class="card setup-state-card hidden" style="position:relative;"><h2>Choose your address</h2><p class="setup-lede">Pick the private web address you will use to open Home Assistant from anywhere.</p><form id="subdomain-form" onsubmit="submitClaim(event)"><div id="address-editor" class="setup-address-combo"><input type="text" id="subdomain-input" required maxlength="32" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="my-rv" aria-describedby="address-status" oninput="updateAddressStatus()"><span class="setup-address-suffix">.cloud.roamiq.com</span></div><div id="address-status" class="setup-address-status" role="status" aria-live="polite">3–32 characters. Use lowercase letters, numbers, and hyphens.</div><div class="setup-address-preview"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span id="address-preview">your-name.cloud.roamiq.com</span></div><div id="claim-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="submit" class="btn btn-primary" id="btn-claim-submit">Claim address</button></form>
+        <div id="state-email-confirm" class="card setup-state-card hidden"><h2>Confirm your email</h2><p class="setup-lede">We sent a code to <strong id="confirm-email-label"></strong>. Enter it below &mdash; no need to leave this page.</p><form onsubmit="submitEmailConfirm(event)"><div class="setup-field"><label for="confirm-code">Confirmation code</label><input class="setup-input" type="text" id="confirm-code" required pattern="[0-9]{6,10}" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,10)" style="padding:12px 16px;text-align:center;font:22px/1 'SF Mono',monospace;letter-spacing:6px;"></div><div id="confirm-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><div id="confirm-notice" class="hidden status status-waiting" role="status" style="margin-top:12px;"></div><button type="submit" class="btn btn-primary" id="btn-confirm-submit">Confirm email</button><button type="button" class="setup-auth-back" id="btn-confirm-resend" onclick="resendConfirmCode()">Resend code</button><button type="button" class="setup-auth-back" onclick="backToAuthFromConfirm()">Use a different email</button></form></div>
+        <div id="state-subdomain" class="card setup-state-card hidden" style="position:relative;"><h2>Choose your address</h2><p class="setup-lede">Pick the private web address you will use to open your system from anywhere.</p><form id="subdomain-form" onsubmit="submitClaim(event)"><div id="address-editor" class="setup-address-combo"><input type="text" id="subdomain-input" required maxlength="32" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="my-rv" aria-describedby="address-status" oninput="updateAddressStatus()"><span class="setup-address-suffix">.cloud.roamiq.com</span></div><div id="address-status" class="setup-address-status" role="status" aria-live="polite">3–32 characters. Use lowercase letters, numbers, and hyphens.</div><div class="setup-address-preview"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span id="address-preview">your-name.cloud.roamiq.com</span></div><div id="claim-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="submit" class="btn btn-primary" id="btn-claim-submit">Claim address</button></form>
           <div id="claim-overlay" class="hidden" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;z-index:10;"><div class="big-spinner"></div><div id="claim-overlay-title" class="setup-title" style="margin-top:24px;text-align:center;">Connecting</div><div id="claim-overlay-sub" role="status" aria-live="polite" class="setup-lede" style="text-align:center;min-height:18px;"></div><div id="claim-overlay-steps" style="margin-top:24px;display:flex;flex-direction:column;gap:8px;width:100%;max-width:260px;"><div class="overlay-step" data-step="reserve"><span class="overlay-step-dot"></span>Reserve address</div><div class="overlay-step" data-step="tunnel"><span class="overlay-step-dot"></span>Provision secure tunnel</div><div class="overlay-step" data-step="ready"><span class="overlay-step-dot"></span>Verify connection</div></div></div>
         </div>
-        <div id="state-plan-picker" class="card setup-state-card hidden"><h2>Choose a plan</h2><p class="setup-lede">Choose the protection that fits your Home Assistant. You can change or cancel anytime.</p><div id="plan-options" style="display:flex;flex-direction:column;"></div><div id="plan-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="button" id="plan-continue" class="btn btn-primary setup-plan-continue" onclick="continueSelectedPlan()" disabled>Choose a plan</button></div>
+        <div id="state-plan-picker" class="card setup-state-card hidden"><h2>Choose a plan</h2><p class="setup-lede">Choose the protection that fits your system. You can change or cancel anytime.</p><div id="plan-options" style="display:flex;flex-direction:column;"></div><div id="plan-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="button" id="plan-continue" class="btn btn-primary setup-plan-continue" onclick="continueSelectedPlan()" disabled>Choose a plan</button></div>
         <div id="state-payment" class="card setup-state-card hidden" style="position:relative;text-align:left;"><div class="setup-kicker">Secure checkout</div><h2 id="payment-title" style="margin-top:5px;">Activate your plan</h2><div class="setup-summary"><div class="setup-payment-plan"><strong id="payment-plan-name"></strong><span class="setup-payment-price"><span id="payment-plan-price"></span><span id="payment-plan-period" class="setup-plan-period"></span></span></div><div id="payment-billing-toggle" style="display:flex;gap:6px;margin-top:12px;"></div></div><div id="promo-section" style="margin-top:14px;"><button type="button" id="promo-reveal" onclick="revealPromoBox()" style="background:none;border:0;padding:0;color:var(--primary);cursor:pointer;">Have a promo code?</button><div id="promo-box" class="hidden"><div style="display:flex;gap:8px;"><input class="setup-input" type="text" id="promo-input" placeholder="Promo code" autocomplete="off" autocapitalize="characters" spellcheck="false" style="padding-right:14px;text-transform:uppercase;" onkeydown="if(event.key==='Enter'){event.preventDefault();applyPromoCode();}"><button type="button" id="promo-apply" onclick="applyPromoCode()" class="rq-row-btn">Apply</button></div><p id="promo-msg" style="font-size:12px;margin:8px 0 0;min-height:16px;"></p></div></div>
           
-          <form id="payment-form" onsubmit="launchHostedCheckout(event)"><div id="payment-order-summary"></div><div id="payment-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><p style="font-size:11.5px;color:#5d6469;margin:16px 0 0;line-height:1.5;">ROAMiQ Cloud is operated by LarsCo, LLC and appears as <strong>ROAMIQ CLOUD</strong> on your statement. By subscribing, you authorize recurring charges until you cancel.</p><button type="submit" class="btn btn-primary" id="btn-payment-submit">Continue to secure payment</button><p id="payment-trust" class="setup-time">Stripe collects your card and billing address on its own secure page. Card details never touch Home Assistant.</p><div id="payment-manual-launch" class="hidden" style="margin-top:14px;padding:12px 14px;background:#08090b;border:1px solid #272c32;border-radius:12px;"><p style="font-size:12px;color:var(--warn);margin:0 0 10px;line-height:1.5;">Your browser blocked the payment window. Use this link to open Stripe's secure checkout.</p><a id="payment-manual-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:block;text-align:center;text-decoration:none;margin:0;" onclick="handleManualLaunchClick()">Open secure payment</a></div><button type="button" id="btn-payment-back" onclick="showPlanPicker()" style="margin-top:12px;background:none;border:0;color:#9aa0a6;cursor:pointer;font-size:13px;width:100%;">← Choose a different plan</button></form>
+          <form id="payment-form" onsubmit="launchHostedCheckout(event)"><div id="payment-order-summary"></div><div id="payment-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><p style="font-size:11.5px;color:#5d6469;margin:16px 0 0;line-height:1.5;">ROAMiQ Cloud is operated by LarsCo, LLC and appears as <strong>ROAMIQ CLOUD</strong> on your statement. By subscribing, you authorize recurring charges until you cancel.</p><button type="submit" class="btn btn-primary" id="btn-payment-submit">Continue to secure payment</button><p id="payment-trust" class="setup-time">Stripe collects your card and billing address on its own secure page. Card details never touch your system.</p><div id="payment-manual-launch" class="hidden" style="margin-top:14px;padding:12px 14px;background:#08090b;border:1px solid #272c32;border-radius:12px;"><p style="font-size:12px;color:var(--warn);margin:0 0 10px;line-height:1.5;">Your browser blocked the payment window. Use this link to open Stripe's secure checkout.</p><a id="payment-manual-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:block;text-align:center;text-decoration:none;margin:0;" onclick="handleManualLaunchClick()">Open secure payment</a></div><button type="button" id="btn-payment-back" onclick="showPlanPicker()" style="margin-top:12px;background:none;border:0;color:#9aa0a6;cursor:pointer;font-size:13px;width:100%;">← Choose a different plan</button></form>
           <div id="payment-overlay" class="hidden" role="dialog" aria-modal="true" aria-labelledby="payment-overlay-title" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;z-index:10;"><div class="big-spinner"></div><div id="payment-overlay-title" class="setup-title" tabindex="-1" style="margin-top:24px;text-align:center;">Processing payment</div><div id="payment-overlay-sub" role="status" aria-live="polite" class="setup-lede" style="text-align:center;min-height:18px;"></div><div id="payment-overlay-steps" style="margin-top:24px;display:flex;flex-direction:column;gap:8px;width:100%;max-width:250px;"><div class="overlay-step" data-step="paying"><span class="overlay-step-dot"></span>Secure payment</div><div class="overlay-step" data-step="activating"><span class="overlay-step-dot"></span>Activate subscription</div><div class="overlay-step" data-step="ready"><span class="overlay-step-dot"></span>Ready to connect</div></div><button type="button" id="payment-activation-retry" class="btn btn-primary hidden" style="width:auto;min-width:180px;margin-top:22px;" onclick="resumeSubscriptionActivation()">Check again</button><button type="button" id="payment-recovery-cancel" class="hidden" style="background:none;border:0;color:#9aa0a6;cursor:pointer;font-size:13px;margin-top:38px;padding:6px 4px;" onclick="cancelPaymentRecovery()">Start over and choose a plan</button></div>
         </div>
-        <div id="state-subscription-success" class="card setup-state-card hidden setup-success"><div class="setup-kicker" style="text-align:left;">Subscription confirmed</div><div class="setup-check-seal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 12.5 5 5 9-10.5"/></svg></div><h2>Your plan is active</h2><p class="setup-lede">You are protected. One last step connects your secure Home Assistant address.</p><div class="setup-success-note"><strong id="subscription-success-plan">ROAMiQ Cloud</strong><br><span style="color:#9aa0a6;">Billing is ready. Finish connecting this device.</span></div><button type="button" class="btn btn-primary" onclick="resumeClaimAfterPayment()">Finish setup</button></div>
-        <div id="state-restarting" class="card setup-state-card hidden"><div class="setup-progress-head"><span class="setup-progress-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span><div><h2>Restarting Home Assistant</h2><p>This one-time restart applies the secure tunnel configuration.</p></div></div><div class="setup-progress-track"><span style="width:70%;"></span></div><div class="setup-progress-status"><div class="spinner"></div><span>Waiting for Home Assistant to come back online…</span></div></div>
+        <div id="state-subscription-success" class="card setup-state-card hidden setup-success"><div class="setup-kicker" style="text-align:left;">Subscription confirmed</div><div class="setup-check-seal"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 12.5 5 5 9-10.5"/></svg></div><h2>Your plan is active</h2><p class="setup-lede">You are protected. One last step connects your secure address.</p><div class="setup-success-note"><strong id="subscription-success-plan">ROAMiQ Cloud</strong><br><span style="color:#9aa0a6;">Billing is ready. Finish connecting this device.</span></div><button type="button" class="btn btn-primary" onclick="resumeClaimAfterPayment()">Finish setup</button></div>
+        <div id="state-restarting" class="card setup-state-card hidden"><div class="setup-progress-head"><span class="setup-progress-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span><div><h2>Restarting your system</h2><p>This one-time restart applies the secure tunnel configuration.</p></div></div><div class="setup-progress-track"><span style="width:70%;"></span></div><div class="setup-progress-status"><div class="spinner"></div><span>Waiting for the system to come back online…</span></div></div>
         <div id="state-tunnel" class="card setup-state-card hidden"><div class="setup-progress-head"><span class="setup-progress-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></span><div><h2 id="tunnel-title">Setting up your connection</h2><p id="tunnel-subtitle">This usually takes about 20 seconds.</p></div></div><div class="setup-progress-track"><span id="tunnel-progress-bar"></span></div><div id="tunnel-status" class="setup-progress-status" role="status" aria-live="polite"><div class="spinner"></div><span id="tunnel-status-text">Downloading tunnel software…</span></div><div class="setup-progress-address"><div class="setup-progress-address-label">Your secure address</div><a id="tunnel-url-pending" href="#" target="_blank" class="tunnel-url" style="display:none;">Preparing address…</a></div></div>
       </div>
     </div>
@@ -1070,12 +1070,12 @@
         </span>
       </div>
       <h1 id="connected-title" class="sh-title">Remote access is online</h1>
-      <p class="sh-subtitle">Your Home Assistant is securely available from anywhere through ROAMiQ Cloud.</p>
+      <p class="sh-subtitle">Your system is securely available from anywhere through ROAMiQ Cloud.</p>
       <a id="tunnel-url" href="#" target="_blank" class="sh-url"
          onclick="return rqOpenExternal(event, this.href);">Setting up...</a>
       <div class="sh-actions">
         <a id="sh-open" href="#" class="sh-btn sh-btn--primary"
-           onclick="return rqOpenExternal(event, document.getElementById('tunnel-url').href);">Open Home Assistant</a>
+           onclick="return rqOpenExternal(event, document.getElementById('tunnel-url').href);">Open system</a>
         <button type="button" class="sh-btn" onclick="taCopy('tunnel-url', this)">Copy link</button>
         <button type="button" class="sh-btn" onclick="switchTab('remote')" aria-label="Open cloud settings">Settings</button>
       </div>
@@ -1130,13 +1130,13 @@
     
     <div id="state-pending-restart" class="card hidden" style="border-color: rgba(251, 191, 36, 0.3);">
       <h2 style="color: var(--warn);">Restart Required</h2>
-      <p id="restart-reason" style="margin-bottom: 12px;">Configuration changes require a Home Assistant restart to take effect.</p>
+      <p id="restart-reason" style="margin-bottom: 12px;">Configuration changes require a system restart to take effect.</p>
       <div class="status" style="background: var(--warn-bg); color: var(--warn);">
         <span>&#9888;</span>
-        <span>Home Assistant needs to restart to apply changes</span>
+        <span>The system needs to restart to apply changes</span>
       </div>
       <button class="btn btn-primary" id="btn-restart" onclick="restartHA()" style="background: var(--warn); color: #000;">
-        Restart Home Assistant
+        Restart system
       </button>
     </div>
 
@@ -1148,7 +1148,7 @@
       <div class="backup-page-header">
         <p class="rq-eyebrow">Backup protection</p>
         <h2>Cloud backups</h2>
-        <p>Automatic recovery points protect your Home Assistant on your schedule and before important updates.</p>
+        <p>Automatic recovery points protect your system on your schedule and before important updates.</p>
       </div>
 
       <div class="backup-health-strip">
@@ -1175,7 +1175,7 @@
         <div style="height:6px;background:var(--border);border-radius:999px;overflow:hidden;">
           <div id="restore-bar" style="height:100%;width:100%;background:var(--primary);transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease;"></div>
         </div>
-        <p style="margin-top:8px;font-size:11px;color:var(--muted);">Home Assistant restarts when the restore applies. This page may briefly disconnect.</p>
+        <p style="margin-top:8px;font-size:11px;color:var(--muted);">The system restarts when the restore applies. This page may briefly disconnect.</p>
       </div>
 
       <div id="backup-status-msg" class="hidden" role="status" aria-live="polite" style="margin-top:10px;">
@@ -1211,7 +1211,7 @@
       <div class="detail-nav"><button type="button" class="detail-back" onclick="switchTab('overview')">&#8592; Overview</button></div>
     <div id="temp-access-section" class="card" style="text-align: left;">
       <h2>Give temporary access</h2>
-      <p>Create a temporary Home Assistant login for a technician or guest. It
+      <p>Create a temporary login for a technician or guest. It
          auto-deletes at the time you choose. No shared passwords or standing
          access left behind.</p>
 
@@ -1224,7 +1224,7 @@
             <label for="ta-email" class="guest-label">Guest email</label>
             <input type="email" id="ta-email" class="guest-input" placeholder="technician@example.com"
                    autocomplete="off" autocapitalize="none">
-            <p style="margin-top:7px;color:var(--muted);font-size:11px;line-height:1.4;">This becomes their Home Assistant username.</p>
+            <p style="margin-top:7px;color:var(--muted);font-size:11px;line-height:1.4;">This becomes their username.</p>
 
             <details class="guest-advanced">
               <summary>Use a custom password</summary>
@@ -1702,14 +1702,14 @@
       const copy = document.getElementById('status-loading-copy');
       const retry = document.getElementById('status-loading-retry');
       if (loading) loading.classList.remove('hidden');
-      if (copy) copy.textContent = 'This Home Assistant is taking longer than expected to respond.';
+      if (copy) copy.textContent = 'Your system is taking longer than expected to respond.';
       if (retry) retry.classList.remove('hidden');
     }
 
     function retryInitialStatus() {
       const copy = document.getElementById('status-loading-copy');
       const retry = document.getElementById('status-loading-retry');
-      if (copy) copy.textContent = 'Checking this Home Assistant...';
+      if (copy) copy.textContent = 'Checking your system...';
       if (retry) retry.classList.add('hidden');
       _loadStatusRetryMs = 3000;
       void loadStatus();
@@ -1756,10 +1756,10 @@
     async function signOutLocal() {
       
       
-      const homeLabel = homeAssistantName || 'this Home Assistant';
+      const homeLabel = homeAssistantName || 'this system';
       const title = homeAssistantName
         ? `Disconnect ${homeAssistantName} from ROAMiQ Cloud?`
-        : 'Disconnect this Home Assistant from ROAMiQ Cloud?';
+        : 'Disconnect this system from ROAMiQ Cloud?';
       const titleParts = homeAssistantName ? [
         { text: 'Disconnect ' },
         { text: homeAssistantName, strong: true },
@@ -1783,14 +1783,14 @@
       }
       bodyParts.push(
         { text: 'Anyone away from home will lose access.\n\n' },
-        { text: 'Your cloud backups and this Home Assistant\'s cloud record stay in place, ' },
+        { text: 'Your cloud backups and this system\'s cloud record stay in place, ' },
         { text: 'so you can reconnect later without starting over.' }
       );
       if (!await rqConfirm(
         title,
         `Remote access to ${homeLabel} will stop immediately. ${addressNote} `
         + 'Anyone away from home will lose access.\n\n'
-        + 'Your cloud backups and this Home Assistant\'s cloud record stay in place, '
+        + 'Your cloud backups and this system\'s cloud record stay in place, '
         + 'so you can reconnect later without starting over.',
         'Sign out',
         { titleParts: titleParts || undefined, bodyParts }
@@ -4590,14 +4590,14 @@
     
     const RESTORE_PHASE_LABELS = {
       queued: 'Queued. Waiting for the add-on to pick it up.',
-      preflight: 'Checking Home Assistant is healthy',
+      preflight: 'Checking the system is healthy',
       snapshotting: 'Taking a safety snapshot first',
       downloading: 'Downloading backup from cloud',
       decrypting: 'Decrypting backup',
       extracting: 'Handing off to Supervisor',
-      applying: 'Restoring. Home Assistant will restart.',
-      rebooting: 'Home Assistant restarting',
-      verifying: 'Waiting for Home Assistant to come back',
+      applying: 'Restoring. The system will restart.',
+      rebooting: 'System restarting',
+      verifying: 'Waiting for the system to come back',
     };
     const PCT_FOR_PHASE = {
       queued: 5,
@@ -5930,7 +5930,7 @@
             await taRenderList();
             await rqAlert(
               "The new password hasn't taken effect",
-              'Home Assistant has not confirmed the change yet. The old password '
+              'The system has not confirmed the change yet. The old password '
               + 'may still be active. Check the add-on log, then try again.');
           }
         }, 2000);
@@ -6192,7 +6192,7 @@
                     '<span><strong>Snapshot before updates</strong>' +
                       '<span class="settings-option-copy">' +
                       (preUpdateAvailable
-                        ? 'Create a recovery point before a Home Assistant Core update. Recommended.'
+                        ? 'Create a recovery point before a system update. Recommended.'
                         : 'Available on Protect and Genius. Your plan does not take a recovery point before updates.') +
                       '</span></span>' +
                   '</label>';
@@ -6447,7 +6447,7 @@
       html += '</div>';
 
       if (b.backup_type === 'pre_update') {
-        html += '<div style="margin-top:14px;padding:10px 12px;background:var(--warn-bg);border-radius:8px;font-size:11px;line-height:1.45;color:var(--warn);">Created automatically before a Home Assistant or add-on update.</div>';
+        html += '<div style="margin-top:14px;padding:10px 12px;background:var(--warn-bg);border-radius:8px;font-size:11px;line-height:1.45;color:var(--warn);">Created automatically before a system or app update.</div>';
       }
 
       
@@ -6458,7 +6458,7 @@
       const restoreHash = '#restore/new?backup=' + rqEsc(b.id);
       html += '<section class="backup-detail-section">' +
         '<h3>Compare</h3>' +
-        '<p>See what has changed between this recovery point and Home Assistant now.</p>' +
+        '<p>See what has changed between this recovery point and your system now.</p>' +
         '<div class="backup-compare-actions">' +
           '<a href="' + compareLiveHash + '" onclick="return rqGoHash(event, \'' + compareLiveHash + '\');" class="backup-primary-action">Compare to current</a>' +
           '<a href="' + comparePickHash + '" onclick="return rqGoHash(event, \'' + comparePickHash + '\');" class="backup-text-action">Choose another backup</a>' +
@@ -6466,7 +6466,7 @@
       '</section>';
 
       html += '<section class="backup-restore-callout">' +
-        '<div><h3>Restore this backup</h3><p>Home Assistant will restart. We’ll create a safety snapshot first.</p></div>' +
+        '<div><h3>Restore this backup</h3><p>The system will restart. We’ll create a safety snapshot first.</p></div>' +
         '<a href="' + restoreHash + '" onclick="return rqGoHash(event, \'' + restoreHash + '\');" class="backup-primary-action">Review restore</a>' +
       '</section>';
 
@@ -6691,7 +6691,7 @@
       }
       if (diff.ha_core && diff.ha_core.changed) {
         html += '<div style="margin-bottom:10px;padding:10px;border:1px solid var(--border);border-radius:6px;">' +
-          '<div style="font-size:13px;font-weight:600;">Home Assistant version</div>' +
+          '<div style="font-size:13px;font-weight:600;">System version</div>' +
           '<div style="font-family:monospace;font-size:12px;color:var(--muted);margin-top:2px;">' + rqEsc(diff.ha_core.from || '') + ' → ' + rqEsc(diff.ha_core.to || '') + '</div></div>';
       }
       
@@ -6753,9 +6753,9 @@
         '<h2 id="rq-compare-title" style="margin-top:4px;">Comparing…</h2>' +
         '<p id="rq-compare-context" style="color:var(--muted);font-size:13px;margin-top:8px;">Loading backup details…</p>' +
         '<div id="rq-diff-host" style="margin-top:16px;">Loading comparison…</div>' +
-        '<p style="margin-top:14px;font-size:11px;line-height:1.5;color:var(--muted);">Compares tracked Home Assistant configuration, not every file stored in the backup.</p>' +
+        '<p style="margin-top:14px;font-size:11px;line-height:1.5;color:var(--muted);">Compares tracked system configuration, not every file stored in the backup.</p>' +
         '<section class="backup-restore-callout">' +
-          '<div><h3 id="rq-compare-restore-title">Restore this backup</h3><p>Open the restore review to choose what to recover before Home Assistant restarts.</p></div>' +
+          '<div><h3 id="rq-compare-restore-title">Restore this backup</h3><p>Open the restore review to choose what to recover before the system restarts.</p></div>' +
           '<a href="' + restoreHash + '" onclick="return rqGoHash(event, \'' + restoreHash + '\');" class="backup-primary-action">Review restore</a>' +
         '</section>' +
         '<p style="margin-top:10px;font-size:12px;color:var(--muted);text-align:center;">' +
@@ -6788,7 +6788,7 @@
         titleHost.textContent = 'Changes since ' + selectedLabel;
         contextHost.innerHTML = '<strong style="color:var(--text);">' + rqEsc(selectedLabel) + '</strong>' +
           (bBackup ? ' &middot; ' + backupMeta(bBackup) : '') +
-          ' <span style="padding:0 5px;">&#8594;</span> <strong style="color:var(--text);">Current Home Assistant</strong> &middot; now';
+          ' <span style="padding:0 5px;">&#8594;</span> <strong style="color:var(--text);">Current system</strong> &middot; now';
       } else {
         const fromLabel = backupLabel(aBackup);
         const toLabel = backupLabel(bBackup);
@@ -6815,12 +6815,12 @@
     ];
     const RESTORE_PHASE_LABEL = {
       queued: 'Queued',
-      preflight: 'Checking Home Assistant',
+      preflight: 'Checking the system',
       snapshotting: 'Taking safety snapshot',
       downloading: 'Downloading backup',
       extracting: 'Handing off to Supervisor',
       applying: 'Restoring (HA will restart)',
-      rebooting: 'Home Assistant restarting',
+      rebooting: 'System restarting',
       verifying: 'Waiting for HA to come back',
     };
     const RESTORE_TERMINAL = ['succeeded', 'failed', 'cancelled', 'rolled_back'];
@@ -6857,7 +6857,7 @@
         '<section class="restore-review-section">' +
           '<p class="rq-eyebrow">Tracked configuration changes</p>' +
           '<h3>Review what changed</h3>' +
-          '<p class="restore-section-copy">This comparison covers tracked Home Assistant configuration. A full restore can also replace files that aren\'t listed here.</p>' +
+          '<p class="restore-section-copy">This comparison covers tracked system configuration. A full restore can also replace files that aren\'t listed here.</p>' +
           '<div id="rq-restore-diff" class="restore-diff-host" style="color:var(--muted);font-size:13px;">Computing changes&hellip;</div>' +
         '</section>' +
         '<section class="restore-review-section">' +
@@ -6874,7 +6874,7 @@
             '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.6 2.8 8.2 7 10 4.2-1.8 7-5.4 7-10V6l-7-3Z"></path><path d="m9 12 2 2 4-4"></path></svg>' +
             '<span><strong>Take a safety snapshot first</strong><small>Recommended. This creates a rollback point before anything is replaced.</small></span>' +
           '</label>' +
-          '<div class="restore-impact"><span id="rq-confirm-warn">&#9888; This replaces your current configuration and restarts Home Assistant.</span></div>' +
+          '<div class="restore-impact"><span id="rq-confirm-warn">&#9888; This replaces your current configuration and restarts the system.</span></div>' +
           '<div class="restore-final-confirm">' +
             '<label class="restore-confirm-label" for="rq-confirm-input">Type <code style="background:var(--bg);padding:1px 5px;border-radius:6px;">restore</code> to confirm this action.</label>' +
             '<input class="restore-confirm-input" type="text" id="rq-confirm-input" placeholder="restore" autocomplete="off">' +
@@ -7118,11 +7118,11 @@
           const needsRefresh = picked.dashboards;
           warn.innerHTML = needsRefresh
             ? 'ℹ Selective restore writes files directly. HA Core won\'t restart, but you\'ll need to refresh this browser tab to see dashboard changes.'
-            : 'ℹ Selective restore writes files directly and calls reload services. Home Assistant won\'t restart. Changes take effect immediately.';
+            : 'ℹ Selective restore writes files directly and calls reload services. The system won\'t restart. Changes take effect immediately.';
           warn.parentElement.style.background = 'rgba(0,191,255,0.08)';
           warn.parentElement.style.color = 'var(--primary)';
         } else {
-          warn.innerHTML = '⚠ This replaces your current configuration and restarts Home Assistant.';
+          warn.innerHTML = '⚠ This replaces your current configuration and restarts the system.';
           warn.parentElement.style.background = 'var(--warn-bg)';
           warn.parentElement.style.color = 'var(--warn)';
         }
@@ -7258,7 +7258,7 @@
       uploading_to_supervisor: 'Handing off to Supervisor…',
       extracting: 'Extracting selected categories…',
       applying: 'Writing files to /config…',
-      rebooting: 'Home Assistant restarting…',
+      rebooting: 'System restarting…',
       succeeded: 'Done',
       failed: 'Failed',
       
@@ -7309,14 +7309,14 @@
             ? ' Refresh your browser tab to see dashboard changes.'
             : '';
           const reloadFailed = (r.reload_failed && r.reload_failed.length)
-            ? ' Reload failed for ' + r.reload_failed.join(', ') + '. Restart Home Assistant to apply those.'
+            ? ' Reload failed for ' + r.reload_failed.join(', ') + '. Restart the system to apply those.'
             : '';
           
           
           
           
           const rebooted = phase === 'rebooting'
-            ? ' Home Assistant has been restarted.'
+            ? ' The system has been restarted.'
             : '';
           html += '<div style="margin-top:14px;font-size:14px;color:var(--success);">✓ Restore complete.</div>' +
             '<p style="margin-top:6px;font-size:12px;color:var(--muted);">' + rqEsc(rebooted + recovered + refresh + reloadFailed) + '</p>';
@@ -7416,7 +7416,7 @@
         const cancel = document.getElementById('rq-cancel');
         if (cancel) cancel.onclick = async () => {
           if (!await rqConfirm('Cancel this restore?',
-            'If the safety snapshot has finished, your Home Assistant is unchanged. If the restore has already started applying, it may be left in a partial state. Use "Roll back" once the job ends to recover.',
+            'If the safety snapshot has finished, your system is unchanged. If the restore has already started applying, it may be left in a partial state. Use "Roll back" once the job ends to recover.',
             'Cancel restore', { cancelLabel: 'Keep going' })) return;
           cancel.disabled = true;
           cancel.textContent = 'Cancelling…';
@@ -7476,7 +7476,7 @@
             '<div class="card"><div class="detail-nav"><a class="detail-back" href="#backups">← Cloud backups</a></div>'
             + '<div style="display:flex;align-items:center;gap:10px;margin-top:12px;">'
             + '<span class="spinner" aria-hidden="true"></span>'
-            + '<strong>Home Assistant is restarting</strong></div>'
+            + '<strong>System is restarting</strong></div>'
             + '<p style="margin-top:8px;color:var(--muted);font-size:13px;">'
             + 'Applying the restore. This page reconnects on its own. You can leave it open.'
             + (waited > 15 ? ' Waiting ' + waited + 's.' : '')
