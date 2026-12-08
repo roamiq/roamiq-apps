@@ -25,7 +25,7 @@ configuration:
   backup_schedule:
     name: Automatic backups
     description: >-
-      How often ROAMiQ backs up this Home Assistant to the cloud. Weekly uses
+      How often ROAMiQ backs up this system to the cloud. Weekly uses
       about a seventh of the data of nightly, which matters on Starlink or
       cellular. Backups run overnight, between 2 and 4 AM local time. Whatever
       you choose, ROAMiQ always takes a safety snapshot before an update, and you
