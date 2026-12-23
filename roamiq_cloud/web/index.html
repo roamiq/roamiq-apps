@@ -25,9 +25,9 @@
       --radius: 10px;
     }
 
+    
 
-
-
+    
     input[type="datetime-local"]::-webkit-calendar-picker-indicator {
       opacity: .9;
       cursor: pointer;
@@ -200,7 +200,7 @@
 
     @keyframes spin { to { transform: rotate(360deg); } }
 
-
+    
     .btn-busy { display: inline-flex; align-items: center; justify-content: center; gap: 9px; }
     .btn-busy .spinner { width: 15px; height: 15px; flex: none; }
 
@@ -264,7 +264,7 @@
 
     .hidden { display: none !important; }
 
-
+    
     .status-header {
       position: relative;
       overflow: hidden;
@@ -408,7 +408,7 @@
     .detail-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
     .detail-back { min-height: 40px; border: 0; background: transparent; color: var(--primary); font: 600 13px/1 'Inter', sans-serif; cursor: pointer; }
     a.detail-back { display: inline-flex; align-items: center; text-decoration: none; }
-
+    
     .settings-option--locked { opacity: .55; }
     .settings-option--locked input { cursor: not-allowed; }
     body.dashboard-detail .status-header { display: none; }
@@ -488,7 +488,7 @@
     .guest-choice-title { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; }
     .guest-choice-icon { width: 14px; height: 14px; flex: none; stroke: currentColor; }
     .guest-choice-copy { display: block; margin-top: 4px; font-size: 11px; font-weight: 400; opacity: 0.78; line-height: 1.35; }
-
+    
     .ta-role-badge { display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px; border-radius: 999px;
       font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; vertical-align: middle; }
     .ta-role-badge--admin { background: rgba(244,185,66,0.14); color: #f4c35e; border: 1px solid rgba(244,185,66,0.45); }
@@ -682,7 +682,7 @@
       opacity: 1;
     }
 
-
+    
     .big-spinner {
       width: 56px;
       height: 56px;
@@ -725,7 +725,7 @@
       50% { transform: scale(1.4); box-shadow: 0 0 0 6px rgba(0, 191, 255, 0); }
     }
 
-
+    
     .auth-tab {
       background: none;
       border: none;
@@ -743,10 +743,10 @@
       color: var(--text);
       border-bottom-color: var(--primary);
     }
-
+    
     .btn-oauth:disabled { opacity: 0.55; cursor: default; }
 
-
+    
     .rq-eyebrow {
       font-size: 11px;
       text-transform: uppercase;
@@ -754,7 +754,7 @@
       color: var(--muted);
       margin: 0 0 8px;
     }
-
+    
     .rq-row-btn {
       flex-shrink: 0;
       display: inline-flex;
@@ -781,17 +781,17 @@
     .rq-row-btn--primary { background: var(--primary); border-color: var(--primary); color: #000; }
     .rq-row-btn--primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); color: #000; }
 
-
+    
     .rq-sheet-scrim {
       position: fixed;
       inset: 0;
       background: rgba(0, 0, 0, 0.6);
       display: flex;
-
+      
       align-items: flex-start;
       justify-content: center;
       overflow-y: auto;
-
+      
       overscroll-behavior: contain;
       padding: 24px;
       z-index: 2000;
@@ -842,26 +842,26 @@
     .rq-sheet-btn--danger { background: var(--error); border-color: var(--error); color: #fff; }
     .rq-sheet-btn--danger:hover { filter: brightness(0.85); color: #fff; }
 
-
+    
     ::selection { background: rgba(0, 191, 255, 0.35); color: var(--text); }
     input, textarea { caret-color: var(--primary); }
     :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-
+    
     .input-well:focus-within { border-color: var(--primary) !important; }
     * { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.2) transparent; }
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-radius: 999px; }
     ::-webkit-scrollbar-track { background: transparent; }
 
-
-
+    
+    
     @media (max-width: 560px), (pointer: coarse) {
       input:not(#mfa-code), select, textarea { font-size: 16px !important; }
-
+      
       .input-well span { font-size: 16px !important; }
     }
 
-
+    
     .setup-shell {
       min-height: 520px;
       padding: clamp(24px, 5vw, 40px);
@@ -968,7 +968,7 @@
       .setup-state-card { will-change: auto; }
     }
 
-
+    
     .setup-shell{position:relative;width:min(460px,100%);min-height:0;margin:0 auto 16px;padding:clamp(24px,5vw,28px);overflow:hidden;background:#0e1013;border:1px solid #272c32;border-radius:18px;box-shadow:0 28px 80px rgba(0,0,0,.42)}
     .setup-shell::before{content:'';position:absolute;width:300px;height:160px;top:-90px;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(0,191,255,.12),transparent 70%);pointer-events:none}
     .setup-stepper{width:min(230px,100%);margin:0 auto 26px}.setup-stepper::before{background:#272c32}.setup-step-number{background:#08090b;border-color:#272c32}.setup-panel-host{max-width:none;position:relative}.setup-shell .setup-state-card{position:relative;padding:0;background:transparent;transform:none;will-change:auto}
@@ -978,7 +978,7 @@
     .setup-field{margin-top:16px}.setup-password-input{position:relative}.setup-field label,.setup-label-row label{display:block;margin-bottom:7px;color:#9aa0a6;font-size:13px;font-weight:500}.setup-label-row{display:flex;justify-content:space-between;align-items:baseline}.setup-label-row a{color:var(--primary);font-size:12px;text-decoration:none}.setup-input{width:100%;min-height:48px;padding:12px 44px 12px 14px;color:#fff;background:#08090b;border:1px solid #272c32;border-radius:11px;font:14.5px/1.3 'Inter',sans-serif}.setup-input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(0,191,255,.18)}.setup-password-toggle{position:absolute;right:7px;bottom:6px;min-width:36px;min-height:36px;padding:5px;border:0;border-radius:8px;background:transparent;color:#5d6469;cursor:pointer}
     .setup-strength{display:flex;gap:5px;margin-top:9px}.setup-strength i{height:4px;flex:1;border-radius:3px;background:#272c32}.setup-password-hint{margin-top:7px!important;color:#5d6469!important;font-size:12px!important}.setup-consent{display:flex;gap:9px;align-items:flex-start;margin-top:16px;color:#9aa0a6;font-size:12.5px}.setup-consent input{flex:0 0 15px;width:15px;height:15px;margin-top:2px;accent-color:var(--primary)}.setup-consent a{color:var(--primary);text-decoration:none}
     .setup-social-divider{display:flex;align-items:center;gap:12px;margin:22px 0 16px;color:#5d6469;font:11px/1 'SF Mono',monospace}.setup-social-divider::before,.setup-social-divider::after{content:'';flex:1;height:1px;background:#1a1e22}.setup-social{display:flex;flex-direction:column;gap:10px}.setup-social .btn-oauth{min-height:44px;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px;color:#e6eaed;background:#08090b;border:1px solid #272c32;border-radius:11px;font:600 14px/1 'Inter',sans-serif;cursor:pointer}.setup-social-note{display:flex;align-items:center;justify-content:center;gap:6px;color:#5d6469;font-size:11.5px}.setup-oauth-legal{margin:0;text-align:center;color:#5d6469;font-size:11.5px;line-height:1.5}.setup-oauth-legal a{color:var(--primary);text-decoration:none}.setup-auth-back{display:block;width:100%;margin-top:12px;padding:8px;border:0;background:transparent;color:#9aa0a6;font:500 13px/1.2 'Inter',sans-serif;cursor:pointer}.setup-auth-back:hover{color:var(--primary)}
-
+    
     .setup-social .btn-oauth-apple{color:#000;background:#fff;border-color:#fff;font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif}
     .setup-create-only{display:none}#state-auth[data-auth-mode='signup'] .setup-create-only{display:flex}#state-auth[data-auth-mode='signup'] .setup-strength{display:flex}#state-auth[data-auth-mode='signup'] .setup-signin-only{display:none}
     .setup-billing-toggle{display:flex;gap:4px;margin-top:18px;padding:4px;background:#08090b;border:1px solid #1a1e22;border-radius:999px}.setup-billing-button{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 16px;border:0;border-radius:999px;background:transparent;color:#9aa0a6;font:600 13.5px/1 'Inter',sans-serif;cursor:pointer}.setup-billing-button.active{color:#001016;background:var(--primary)}.setup-billing-save{color:#22c98a;font:10.5px/1 'SF Mono',monospace}.setup-billing-button.active .setup-billing-save{color:#001016}
@@ -1046,12 +1046,12 @@
             <div id="auth-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="submit" class="btn btn-primary" id="btn-auth-submit">Sign in</button>
           </form>
           <div class="setup-social-divider">OR</div><div class="setup-social">
-
+            
             <button type="button" class="btn-oauth btn-oauth-apple hidden" id="btn-oauth-apple" onclick="signInOAuth('apple')" disabled><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Continue with Apple</button>
             <button type="button" class="btn-oauth" onclick="signInOAuth('google')" disabled><svg width="17" height="17" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.5 12.2c0-.7-.1-1.4-.2-2H12V14h5.9a5 5 0 0 1-2.2 3.3V20h3.5c2-1.9 3.3-4.7 3.3-7.8Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.5-2.7c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2.1v2.8A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.6l3.1-3.1A11 11 0 0 0 2.1 7.1l3.6 2.8C6.6 7.3 9.1 5.4 12 5.4Z"/></svg>Continue with Google</button>
             <button type="button" class="btn-oauth" onclick="signInOAuth('github')" disabled><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>Continue with GitHub</button>
             <div class="setup-social-note">Opens a secure browser window to sign in.</div>
-
+            
             <p id="oauth-legal-disclosure" class="setup-signin-only setup-oauth-legal">By continuing, you agree to the <a href="https://cloud.roamiq.com/terms" data-legal-path="/terms" target="_blank" rel="noopener" onclick="return openLegal(event,'/terms','Terms of Service')">Terms of Service</a>, <a href="https://cloud.roamiq.com/privacy" data-legal-path="/privacy" target="_blank" rel="noopener" onclick="return openLegal(event,'/privacy','Privacy Policy')">Privacy Policy</a>, and <a href="https://cloud.roamiq.com/acceptable-use" data-legal-path="/acceptable-use" target="_blank" rel="noopener" onclick="return openLegal(event,'/acceptable-use','Acceptable Use Policy')">Acceptable Use Policy</a>.</p>
           </div><div id="oauth-waiting" class="hidden status status-waiting" role="status" style="margin-top:14px;"><div class="spinner"></div><span style="flex:1;">Waiting for sign-in…</span><button type="button" onclick="cancelOAuthWait()" style="background:none;border:0;color:var(--primary);cursor:pointer;">Cancel</button></div>
         </div>
@@ -1061,9 +1061,18 @@
         <div id="state-subdomain" class="card setup-state-card hidden" style="position:relative;"><h2>Choose your address</h2><p class="setup-lede">Pick the private web address you will use to open your system from anywhere.</p><form id="subdomain-form" onsubmit="submitClaim(event)"><div id="address-editor" class="setup-address-combo"><input type="text" id="subdomain-input" required maxlength="32" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="my-rv" aria-describedby="address-status" oninput="updateAddressStatus()"><span class="setup-address-suffix">.cloud.roamiq.com</span></div><div id="address-status" class="setup-address-status" role="status" aria-live="polite">3–32 characters. Use lowercase letters, numbers, and hyphens.</div><div class="setup-address-preview"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span id="address-preview">your-name.cloud.roamiq.com</span></div><div id="claim-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="submit" class="btn btn-primary" id="btn-claim-submit">Claim address</button></form>
           <div id="claim-overlay" class="hidden" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;z-index:10;"><div class="big-spinner"></div><div id="claim-overlay-title" class="setup-title" style="margin-top:24px;text-align:center;">Connecting</div><div id="claim-overlay-sub" role="status" aria-live="polite" class="setup-lede" style="text-align:center;min-height:18px;"></div><div id="claim-overlay-steps" style="margin-top:24px;display:flex;flex-direction:column;gap:8px;width:100%;max-width:260px;"><div class="overlay-step" data-step="reserve"><span class="overlay-step-dot"></span>Reserve address</div><div class="overlay-step" data-step="tunnel"><span class="overlay-step-dot"></span>Provision secure tunnel</div><div class="overlay-step" data-step="ready"><span class="overlay-step-dot"></span>Verify connection</div></div></div>
         </div>
-        <div id="state-plan-picker" class="card setup-state-card hidden"><h2>Choose a plan</h2><p class="setup-lede">Choose the protection that fits your system. You can change or cancel anytime.</p><div id="plan-options" style="display:flex;flex-direction:column;"></div><div id="plan-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="button" id="plan-continue" class="btn btn-primary setup-plan-continue" onclick="continueSelectedPlan()" disabled>Choose a plan</button></div>
+        <div id="state-plan-picker" class="card setup-state-card hidden"><h2>Choose a plan</h2><p class="setup-lede">Choose the protection that fits your system. You can change or cancel anytime.</p><div id="plan-options" style="display:flex;flex-direction:column;"></div>
+          <div id="ai-plan-notice" class="hidden" style="margin:14px 0;text-align:left;font-size:14px;line-height:1.5">
+            <div id="ai-launch-offer" class="hidden" style="margin-bottom:10px;color:var(--primary)">No monthly AI usage limit during launch. This offer may change at any time. No automatic overage charges. Fair use and rate limits apply.</div>
+            <div style="margin-bottom:10px">We may store and review selected chats, device details and actions to identify problems and improve ROAMiQ AI. Read the <a id="ai-enrollment-link" target="_blank" rel="noopener noreferrer" style="color:var(--primary)">ROAMiQ AI terms</a>.</div>
+            <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer">
+              <input id="ai-enrollment" type="checkbox" required autocomplete="off" style="flex:none;width:20px;height:20px;margin:2px 0;accent-color:var(--primary)" onchange="selectPlanChoice(selectedPlanTier, false)">
+              <span>I agree to the ROAMiQ AI terms, including this use of chat content.</span>
+            </label>
+          </div>
+          <div id="plan-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><button type="button" id="plan-continue" class="btn btn-primary setup-plan-continue" onclick="continueSelectedPlan()" disabled>Choose a plan</button></div>
         <div id="state-payment" class="card setup-state-card hidden" style="position:relative;text-align:left;"><div class="setup-kicker">Secure checkout</div><h2 id="payment-title" style="margin-top:5px;">Activate your plan</h2><div class="setup-summary"><div class="setup-payment-plan"><strong id="payment-plan-name"></strong><span class="setup-payment-price"><span id="payment-plan-price"></span><span id="payment-plan-period" class="setup-plan-period"></span></span></div><div id="payment-billing-toggle" style="display:flex;gap:6px;margin-top:12px;"></div></div><div id="promo-section" style="margin-top:14px;"><button type="button" id="promo-reveal" onclick="revealPromoBox()" style="background:none;border:0;padding:0;color:var(--primary);cursor:pointer;">Have a promo code?</button><div id="promo-box" class="hidden"><div style="display:flex;gap:8px;"><input class="setup-input" type="text" id="promo-input" placeholder="Promo code" autocomplete="off" autocapitalize="characters" spellcheck="false" style="padding-right:14px;text-transform:uppercase;" onkeydown="if(event.key==='Enter'){event.preventDefault();applyPromoCode();}"><button type="button" id="promo-apply" onclick="applyPromoCode()" class="rq-row-btn">Apply</button></div><p id="promo-msg" style="font-size:12px;margin:8px 0 0;min-height:16px;"></p></div></div>
-
+          
           <form id="payment-form" onsubmit="launchHostedCheckout(event)"><div id="payment-order-summary"></div><div id="payment-error" class="hidden status status-error" role="alert" style="margin-top:12px;"></div><p style="font-size:11.5px;color:#5d6469;margin:16px 0 0;line-height:1.5;">ROAMiQ Cloud is operated by LarsCo, LLC and appears as <strong>ROAMIQ CLOUD</strong> on your statement. By subscribing, you authorize recurring charges until you cancel.</p><button type="submit" class="btn btn-primary" id="btn-payment-submit">Continue to secure payment</button><p id="payment-trust" class="setup-time">Stripe collects your card and billing address on its own secure page. Card details never touch your system.</p><div id="payment-manual-launch" class="hidden" style="margin-top:14px;padding:12px 14px;background:#08090b;border:1px solid #272c32;border-radius:12px;"><p style="font-size:12px;color:var(--warn);margin:0 0 10px;line-height:1.5;">Your browser blocked the payment window. Use this link to open Stripe's secure checkout.</p><a id="payment-manual-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:block;text-align:center;text-decoration:none;margin:0;" onclick="handleManualLaunchClick()">Open secure payment</a></div><button type="button" id="btn-payment-back" onclick="showPlanPicker()" style="margin-top:12px;background:none;border:0;color:#9aa0a6;cursor:pointer;font-size:13px;width:100%;">← Choose a different plan</button></form>
           <div id="payment-overlay" class="hidden" role="dialog" aria-modal="true" aria-labelledby="payment-overlay-title" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;z-index:10;"><div class="big-spinner"></div><div id="payment-overlay-title" class="setup-title" tabindex="-1" style="margin-top:24px;text-align:center;">Processing payment</div><div id="payment-overlay-sub" role="status" aria-live="polite" class="setup-lede" style="text-align:center;min-height:18px;"></div><div id="payment-overlay-steps" style="margin-top:24px;display:flex;flex-direction:column;gap:8px;width:100%;max-width:250px;"><div class="overlay-step" data-step="paying"><span class="overlay-step-dot"></span>Secure payment</div><div class="overlay-step" data-step="activating"><span class="overlay-step-dot"></span>Activate subscription</div><div class="overlay-step" data-step="ready"><span class="overlay-step-dot"></span>Ready to connect</div></div><button type="button" id="payment-activation-retry" class="btn btn-primary hidden" style="width:auto;min-width:180px;margin-top:22px;" onclick="resumeSubscriptionActivation()">Check again</button><button type="button" id="payment-recovery-cancel" class="hidden" style="background:none;border:0;color:#9aa0a6;cursor:pointer;font-size:13px;margin-top:38px;padding:6px 4px;" onclick="cancelPaymentRecovery()">Start over and choose a plan</button></div>
         </div>
@@ -1072,7 +1081,7 @@
         <div id="state-tunnel" class="card setup-state-card hidden"><div class="setup-progress-head"><span class="setup-progress-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></span><div><h2 id="tunnel-title">Setting up your connection</h2><p id="tunnel-subtitle">This usually takes about 20 seconds.</p></div></div><div class="setup-progress-track"><span id="tunnel-progress-bar"></span></div><div id="tunnel-status" class="setup-progress-status" role="status" aria-live="polite"><div class="spinner"></div><span id="tunnel-status-text">Downloading tunnel software…</span></div><div class="setup-progress-address"><div class="setup-progress-address-label">Your secure address</div><a id="tunnel-url-pending" href="#" target="_blank" class="tunnel-url" style="display:none;">Preparing address…</a></div></div>
       </div>
     </div>
-
+    
     <section id="state-connected" class="status-header hidden" aria-labelledby="connected-title">
       <div class="sh-topline">
         <span class="sh-status"><span class="sh-dot" aria-hidden="true">&#9679;</span> Online</span>
@@ -1114,7 +1123,7 @@
         </section>
       </div>
 
-
+      
 
       <section class="activity-card" aria-labelledby="overview-activity-title">
         <p class="rq-eyebrow">Recent activity</p>
@@ -1130,7 +1139,7 @@
         <button type="button" class="detail-back" onclick="switchTab('overview')">&#8592; Overview</button>
       </div>
     </section>
-
+    
     <div id="state-error" class="card setup-state-card hidden setup-success">
       <div class="setup-check-seal" style="color:var(--error);background:var(--error-bg);border-color:rgba(239,68,68,.4);"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 6l12 12M18 6 6 18"/></svg></div>
       <h2>Couldn't finish setup</h2>
@@ -1139,7 +1148,7 @@
       <button class="btn btn-primary" id="btn-error-repair" onclick="startPairing()" style="display:none;">Re-pair device</button>
       <button class="btn btn-primary" id="btn-error-retry" onclick="retryTunnelSetup()">Try again</button>
     </div>
-
+    
     <div id="state-pending-restart" class="card hidden" style="border-color: rgba(251, 191, 36, 0.3);">
       <h2 style="color: var(--warn);">Restart Required</h2>
       <p id="restart-reason" style="margin-bottom: 12px;">Configuration changes require a system restart to take effect.</p>
@@ -1152,10 +1161,10 @@
       </button>
     </div>
 
-
+    
     <div id="panel-backups" class="tab-panel hidden" role="tabpanel" aria-labelledby="tab-backups">
       <div class="detail-nav"><button type="button" class="detail-back" onclick="switchTab('overview')">&#8592; Overview</button></div>
-
+    
     <section id="backup-section" class="card" style="text-align:left;">
       <div class="backup-page-header">
         <p class="rq-eyebrow">Backup protection</p>
@@ -1176,7 +1185,7 @@
 
       <p class="backup-health-meta">Back Up Now can use cellular data even when data saver is on. Scheduled backups wait and retry when it turns off.</p>
 
-
+      
       <div id="restore-status" class="hidden" style="margin-top:12px;padding:12px;border:1px solid rgba(0,191,255,0.3);border-radius:8px;background:rgba(0,191,255,0.05);">
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
           <div class="spinner" aria-hidden="true"></div>
@@ -1220,7 +1229,7 @@
       <a href="https://cloud.roamiq.com/backups" target="_blank" rel="noopener" onclick="return rqOpenExternal(event, this.href);" class="backup-cloud-link">Manage cloud backups on cloud.roamiq.com &#8599;</a>
     </section>    </div>
 
-
+    
     <div id="panel-guests" class="tab-panel hidden" role="tabpanel" aria-labelledby="tab-guests">
       <div class="detail-nav"><button type="button" class="detail-back" onclick="switchTab('overview')">&#8592; Overview</button></div>
     <div id="temp-access-section" class="card" style="text-align: left;">
@@ -1229,7 +1238,7 @@
          auto-deletes at the time you choose. No shared passwords or standing
          access left behind.</p>
 
-
+      
       <div id="ta-form" class="guest-form-shell">
         <div class="guest-form-grid">
           <section class="guest-form-section" aria-labelledby="guest-who-title">
@@ -1319,7 +1328,7 @@
           <button class="btn btn-primary" id="ta-grant-btn" onclick="taGrant()">Create temporary login</button>
         </div>
       </div>
-
+      
       <div id="ta-creds" class="hidden" style="margin-top:16px;padding:16px;border:1px solid rgba(34,197,94,0.3);border-radius:8px;background:var(--success-bg);">
         <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
           <span style="color:var(--success);font-size:18px;">&#10003;</span>
@@ -1350,7 +1359,7 @@
           </div>
         </div>
 
-
+        
         <div id="ta-cred-pending" class="hidden" style="margin-top:8px;font-size:12px;color:var(--muted);display:flex;align-items:flex-start;gap:8px;">
           <span class="spinner" aria-hidden="true" style="width:12px;height:12px;border-width:2px;flex:none;margin-top:2px;"></span>
           <span role="status">Provisioning the login… the password appears here once HA creates the
@@ -1361,7 +1370,7 @@
         <button class="btn btn-primary" onclick="taReset()" style="margin-top:16px;">Done</button>
       </div>
 
-
+      
       <div id="ta-list" style="margin-top:16px;"></div>
 
       <p style="margin-top:12px;font-size:12px;color:var(--muted);text-align:center;">
@@ -1379,7 +1388,7 @@
       <div id="connect-ai-panel-body"></div>
     </div>
 
-
+    
     <section id="settings-accordion" class="card hidden" style="text-align:left;">
       <div class="settings-page-header">
         <p class="rq-eyebrow">Cloud settings</p>
@@ -1392,7 +1401,7 @@
         <button type="button" class="dashboard-action" onclick="switchTab('connect-ai')">Connect your AI <span class="settings-beta">Beta</span></button>
       </details>
     </section>
-
+    
     <div id="session-footer" class="hidden" style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 12px; color: var(--muted); text-align: left;">
       <span class="session-account">
         <span id="session-footer-label">Signed in to ROAMiQ Cloud</span>
@@ -1415,8 +1424,8 @@
     const BASE = new URL('.', window.location.href).href;
     let CLOUD_ORIGIN = null;
     let cloudOriginError = null;
-
-
+    
+    
     const cloudOriginReady = fetch(BASE + 'api/cloud-config')
       .then(async response => {
         if (!response.ok) throw new Error('Cloud configuration is unavailable.');
@@ -1434,10 +1443,10 @@
       document.querySelectorAll('#state-auth .btn-oauth').forEach(button => {
         button.disabled = !origin;
       });
-
-
-
-
+      
+      
+      
+      
       if (origin) prepareOAuthHandoff();
     });
 
@@ -1448,10 +1457,10 @@
     }
     let polling = false;
 
-
-
-
-
+    
+    
+    
+    
     const POLL_USER_DRIVEN_STATES = [
       'state-auth', 'state-email-confirm', 'state-mfa', 'state-account-review', 'state-subdomain',
       'state-plan-picker', 'state-payment', 'state-subscription-success',
@@ -1460,21 +1469,21 @@
       const el = document.getElementById(id);
       return !!el && !el.classList.contains('hidden');
     };
-
-
-
+    
+    
+    
     let statusKnown = false;
 
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     async function haOriginFields() {
       try {
         const resp = await fetch(BASE + 'api/status');
@@ -1489,19 +1498,27 @@
     }
     let lastPairingCode = null;
     let authJwt = sessionStorage.getItem('roamiq_jwt') || null;
-
-
-
+    
+    
+    
     let pendingConfirmEmail = sessionStorage.getItem('roamiq_pending_email') || null;
-
+    
     let authMode = 'signin';
     let mfaPending = null;  
     let cloudConfig = null;
     let pendingPlan = null;
-
-
-
-    const COMING_SOON_TIERS = ['protect', 'genius'];
+    const AI_ENROLLMENT_VERSION = 1;
+    function aiPlan(tier) { return tier === 'protect' || tier === 'genius'; }
+    function planLocked(tier) {
+      if (!aiPlan(tier)) return tier !== 'connect' && !(SIMULATE_SETUP && tier === 'remote');
+      return cloudConfig?.ai_sales_enabled !== true ||
+        cloudConfig?.ai_enrollment_version !== AI_ENROLLMENT_VERSION;
+    }
+    function planAccepted(tier) {
+      return !planLocked(tier) && (!aiPlan(tier) || (
+        tier === selectedPlanTier && document.getElementById('ai-enrollment').checked
+      ));
+    }
     const SIMULATE_SETUP = new URLSearchParams(window.location.search).get('simulate') === '1';
     let simulationSubscriptionActive = false;
 
@@ -1525,8 +1542,8 @@
     let setupNavigationLocked = false;
     const setupLastStateByStep = {};
 
-
-
+    
+    
     const setupPanelHost = document.getElementById('setup-panel-host');
     const setupErrorCard = document.getElementById('state-error');
     if (setupPanelHost && setupErrorCard) setupPanelHost.appendChild(setupErrorCard);
@@ -1537,7 +1554,7 @@
         id => document.getElementById(id).classList.add('hidden')
       );
       document.getElementById('setup-shell').classList.add('hidden');
-
+      
       ['panel-overview', 'panel-remote', 'panel-backups', 'panel-guests', 'panel-connect-ai'].forEach(
         id => { const el = document.getElementById(id); if (el) el.classList.add('hidden'); }
       );
@@ -1639,8 +1656,8 @@
     });
     updateSetupStepper(1);
 
-
-
+    
+    
     function relocateSettingsAccordion() {
       const acc = document.getElementById('settings-accordion');
       const panel = document.getElementById('panel-remote');
@@ -1650,7 +1667,7 @@
       }
     }
 
-
+    
     let currentTab = 'overview';
     function switchTab(id) {
       const panels = {
@@ -1697,10 +1714,10 @@
         if (retry) retry.classList.add('hidden');
         renderStatus(data);
         _loadStatusRetryMs = 3000;
-
-
-
-
+        
+        
+        
+        
         if ((data.has_token || data.pairing_code) && !polling) {
           polling = true;
           pollStatus(data.connected ? 30000 : 3000);
@@ -1709,11 +1726,11 @@
         clearTimeout(timeout);
         console.error('Status check failed:', e);
         showInitialStatusError();
-
-
-
-
-
+        
+        
+        
+        
+        
         if (!polling && !_loadStatusRetryPending) {
           _loadStatusRetryPending = true;
           setTimeout(() => { _loadStatusRetryPending = false; loadStatus(); }, _loadStatusRetryMs);
@@ -1741,13 +1758,13 @@
     }
 
     let _loadStatusRetryMs = 3000;
-
-
+    
+    
     let _loadStatusRetryPending = false;
 
-
-
-
+    
+    
+    
     function renderAccountEmail(email) {
       const nextEmail = email || null;
       if (nextEmail !== sessionEmail) sessionEmailVisible = false;
@@ -1769,18 +1786,18 @@
     let homeAssistantName = '';
     let cloudAddress = '';
 
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
     async function signOutLocal() {
-
-
+      
+      
       const homeLabel = homeAssistantName || 'this system';
       const title = homeAssistantName
         ? `Disconnect ${homeAssistantName} from ROAMiQ Cloud?`
@@ -1820,9 +1837,9 @@
         'Sign out',
         { titleParts: titleParts || undefined, bodyParts }
       )) return false;
-
-
-
+      
+      
+      
       const lmsg = document.getElementById('rq-logout-msg');
       if (lmsg) lmsg.textContent = 'Signing out…';
 
@@ -1842,7 +1859,7 @@
       location.reload();
     }
 
-
+    
     let sessionEmail = null;
     let sessionEmailVisible = false;
 
@@ -1868,13 +1885,13 @@
       renderSessionFooter();
     }
 
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
     function renderSessionFooter() {
       const footer = document.getElementById('session-footer');
       if (!footer) return;
@@ -1898,8 +1915,8 @@
 
     function renderStatus(data) {
       statusKnown = true;
-
-
+      
+      
       renderAccountEmail(data.account_email);
       if (data.connected || data.tunnel_phase === 'connected') clearPaymentRecovery();
       homeAssistantName = typeof data.ha_name === 'string' ? data.ha_name.trim() : '';
@@ -1909,19 +1926,19 @@
       } else {
         cloudAddress = '';
       }
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
       const inHashView = !!window.location.hash && window.location.hash !== '#';
       if (inHashView) {
-
-
-
-
-
+        
+        
+        
+        
+        
         if (data.connected || data.tunnel_phase === 'connected') {
           ['state-connected', 'panel-' + currentTab].forEach(id => {
             const el = document.getElementById(id);
@@ -1929,15 +1946,15 @@
               el.dataset.rqHidByView = '1';
             }
           });
-
-
-
-
-
+          
+          
+          
+          
+          
           relocateSettingsAccordion();
         }
-
-
+        
+        
         if (data.url) {
           const urlEl = document.getElementById('tunnel-url');
           if (urlEl) {
@@ -1948,28 +1965,28 @@
         return;
       }
 
-
-
+      
+      
       if (data.logged_out) {
         showAuth();
         return;
       }
 
-
-
-
-
+      
+      
+      
+      
       if (!data.has_token &&
           (data.pairing_status === 'timeout' || data.pairing_status === 'error')) {
-
-
-
-
-
-
-
-
-
+        
+        
+        
+        
+        
+        
+        
+        
+        
         if (POLL_USER_DRIVEN_STATES.some(isCardVisible)) return;
         hideClaimOverlay();
         showError(
@@ -1983,13 +2000,13 @@
       }
 
       if (!data.has_token && !data.pairing_code) {
-
-
-
-
-
-
-
+        
+        
+        
+        
+        
+        
+        
         if (POLL_USER_DRIVEN_STATES.concat('state-initial').some(isCardVisible)) return;
         if (!setupIntroSeen) showInitial();
         else showAuth();
@@ -1997,15 +2014,15 @@
       }
 
       if (!data.has_token && data.pairing_code) {
-
-
-
+        
+        
+        
         lastPairingCode = data.pairing_code;
-
-
-
-
-
+        
+        
+        
+        
+        
         if (POLL_USER_DRIVEN_STATES.some(isCardVisible)) return;
         if (authJwt) {
           showSubdomain();
@@ -2015,17 +2032,17 @@
         return;
       }
 
-
+      
       if (data.ha_restarting) {
         hideAll();
         document.getElementById('state-restarting').classList.remove('hidden');
         return;
       }
 
-
-
-
-
+      
+      
+      
+      
       if (data.lifecycle_message && data.lifecycle_state === 'suspended') {
         showLifecyclePaused(data.lifecycle_state, data.lifecycle_message);
         return;
@@ -2043,7 +2060,7 @@
         return;
       }
 
-
+      
       showTunnelProgress(phase, data.url, data.tunnel_error, data.pending_restart, data.pending_restart_reason);
     }
 
@@ -2051,31 +2068,31 @@
     function showInitial() { hideAll(); document.getElementById('state-initial').classList.remove('hidden'); }
     function beginOnboarding() { setupIntroSeen = true; sessionStorage.setItem('roamiq_setup_intro_seen', '1'); showAuth(); }
     function showAuth() {
-
+      
       if (pendingConfirmEmail && !authJwt) { showEmailConfirm(pendingConfirmEmail); return; }
       hideAll();
       document.getElementById('state-auth').classList.remove('hidden');
       if (window.rqConnectAi) window.rqConnectAi.renderSignedOut();
       hideError('auth-error');
       ensureOAuthHandoff();
-
-
-
+      
+      
+      
       const submit = document.getElementById('btn-auth-submit');
       if (submit) {
         submit.classList.remove('btn-busy');
         submit.disabled = false;
         submit.textContent = authMode === 'signin' ? 'Sign In' : 'Create Account';
       }
-
-
+      
+      
       const email = document.getElementById('auth-email');
       if (email) { try { email.focus({ preventScroll: true }); } catch (e) {} }
     }
 
-
-
-
+    
+    
+    
     function showMfaChallengeCard() {
       hideAll();
       document.getElementById('state-mfa').classList.remove('hidden');
@@ -2091,11 +2108,11 @@
       showAuth();
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     let reclaimAttempted = false;
     async function tryReclaim() {
       if (!SIMULATE_SETUP) { try { await ensureCloudOrigin(); } catch (e) { return false; } }
@@ -2111,8 +2128,8 @@
       const claim = () => fetch(CLOUD_ORIGIN + '/api/connect/auto-claim', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + authJwt },
-
-
+        
+        
         body: JSON.stringify({ code: lastPairingCode, ...haOrigin }),
       });
       try {
@@ -2132,15 +2149,15 @@
           hideClaimOverlay(); showSubscriptionRequired(); return true;
         }
         if (resp.ok && data.reclaimed) {
-
-
+          
+          
           showClaimOverlay('Provisioning tunnel', 'Reconnecting your secure Cloudflare tunnel…', 'tunnel');
           try { await fetch(BASE + 'api/poll-now', { method: 'POST' }); } catch (e) {}
           polling = true; pollStatus(); loadStatus();
           return true;
         }
-
-
+        
+        
         hideClaimOverlay();
         return false;
       } catch (e) {
@@ -2177,23 +2194,23 @@
     }
     function ensureSuggestedSubdomain() { const input = document.getElementById('subdomain-input'); if (input && !input.value) input.value = makeSuggestedSubdomain(); updateAddressStatus(); }
     async function showSubdomain() {
-
+      
       if (await tryReclaim()) return;
       ensureSuggestedSubdomain();
       hideAll();
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
       hideClaimOverlay();
       document.getElementById('state-subdomain').classList.remove('hidden');
       hideError('claim-error');
-
-
-
-
+      
+      
+      
+      
       try {
         const resp = await fetch(BASE + 'api/status');
         renderAccountEmail((await resp.json()).account_email);
@@ -2201,6 +2218,8 @@
     }
 
     async function showSubscriptionRequired() {
+      document.getElementById('ai-enrollment').checked = false;
+      document.getElementById('ai-plan-notice').classList.add('hidden');
       hideAll(); document.getElementById('state-plan-picker').classList.remove('hidden'); hideError('plan-error');
       if (!SIMULATE_SETUP) {
         try { await ensureCloudOrigin(); }
@@ -2210,14 +2229,14 @@
       const container = document.getElementById('plan-options'), continueButton = document.getElementById('plan-continue');
       continueButton.disabled = true; continueButton.textContent = 'Choose a plan';
       if (SIMULATE_SETUP) cloudConfig = { plans:{ remote:{ name:'Remote Access', price_monthly:5, price_annual:50, features:['Secure remote access','Automatic tunnel setup'] } } };
-      if (!cloudConfig) { try { const resp = await fetch(CLOUD_ORIGIN + '/api/public-config'); cloudConfig = await resp.json(); } catch(e) { showFieldError('plan-error', "Couldn't load plans. Check your connection."); container.innerHTML = '<button type="button" class="btn btn-primary" onclick="showSubscriptionRequired()">Try again</button>'; return; } }
+      if (!cloudConfig) { try { const resp = await fetch(CLOUD_ORIGIN + '/api/public-config', { cache: 'no-store' }); if (!resp.ok) throw new Error('Plans unavailable'); cloudConfig = await resp.json(); } catch(e) { showFieldError('plan-error', "Couldn't load plans. Check your connection."); container.innerHTML = '<button type="button" class="btn btn-primary" onclick="showSubscriptionRequired()">Try again</button>'; return; } }
       container.innerHTML = '';
-      const plans = Object.entries((cloudConfig && cloudConfig.plans) || {}), bookable = plans.filter(([tier]) => !COMING_SOON_TIERS.includes(tier));
+      const plans = Object.entries((cloudConfig && cloudConfig.plans) || {}), bookable = plans.filter(([tier]) => !planLocked(tier));
       if (!bookable.length) { showFieldError('plan-error', "Plans aren't available right now. Try again in a few minutes."); return; }
       container.appendChild(buildBillingToggle());
       if (!selectedPlanTier || !bookable.some(([tier]) => tier === selectedPlanTier)) selectedPlanTier = bookable[0][0];
       for (const [tier, plan] of plans) {
-        const locked = COMING_SOON_TIERS.includes(tier), annual = planBillingPeriod === 'annual', price = plan['price_' + planBillingPeriod];
+        const locked = planLocked(tier), annual = planBillingPeriod === 'annual', price = plan['price_' + planBillingPeriod];
         const card = document.createElement('button'); card.type = 'button'; card.className = 'setup-plan-card' + (tier === selectedPlanTier && !locked ? ' selected' : ''); card.disabled = locked; card.dataset.tier = tier; card.setAttribute('aria-pressed', String(tier === selectedPlanTier && !locked)); if (!locked) card.onclick = () => selectPlanChoice(tier);
         const monthly = Number(plan.price_monthly), annualPrice = Number(plan.price_annual), save = annual && Number.isFinite(monthly) && Number.isFinite(annualPrice) ? Math.max(0, Math.round(monthly * 12 - annualPrice)) : 0, perMonth = annual && Number.isFinite(Number(price)) ? (Number(price) / 12).toFixed(2).replace(/\.00$/, '') : '';
         card.innerHTML = '<span class="setup-plan-radio" aria-hidden="true"></span><div class="setup-plan-row"><span class="setup-plan-name">' + rqEsc(plan.name || tier) + (locked ? '<span class="setup-plan-badge">Coming soon</span>' : '') + '</span><span class="setup-plan-price">$' + rqEsc(String(price == null ? 'Unavailable' : price)) + '<span class="setup-plan-period">/' + (annual ? 'yr' : 'mo') + '</span></span></div><div class="setup-plan-features">' + rqEsc((plan.features || []).join(' · ')) + '</div>' + (annual && perMonth ? '<div class="setup-plan-savings">$' + perMonth + '/mo billed yearly' + (save ? ' · save $' + save + '/yr' : '') + '</div>' : '');
@@ -2226,7 +2245,7 @@
       selectPlanChoice(selectedPlanTier, false);
     }
 
-
+    
     let planBillingPeriod = 'monthly';
     let selectedPlanTier = null;
     function setPlanBillingPeriod(period) { planBillingPeriod = period === 'annual' ? 'annual' : 'monthly'; void showSubscriptionRequired(); }
@@ -2236,11 +2255,18 @@
       wrap.appendChild(make('monthly','Monthly')); wrap.appendChild(make('annual','Annual','save 17%')); return wrap;
     }
     function selectPlanChoice(tier, focusCard = true) {
+      const checkbox = document.getElementById('ai-enrollment');
+      if (tier !== selectedPlanTier) checkbox.checked = false;
+      const enroll = aiPlan(tier) && !planLocked(tier);
+      checkbox.disabled = !enroll;
+      document.getElementById('ai-plan-notice').classList.toggle('hidden', !enroll);
+      document.getElementById('ai-launch-offer').classList.toggle('hidden', cloudConfig?.ai_launch_uncapped !== true);
+      if (enroll) document.getElementById('ai-enrollment-link').href = CLOUD_ORIGIN + '/legal/ai-enrollment';
       selectedPlanTier=tier; document.querySelectorAll('#plan-options .setup-plan-card').forEach(card=>{const selected=card.dataset.tier===tier&&!card.disabled;card.classList.toggle('selected',selected);card.setAttribute('aria-pressed',String(selected));});
-      const plan=cloudConfig&&cloudConfig.plans&&cloudConfig.plans[tier],button=document.getElementById('plan-continue'); if(!plan||COMING_SOON_TIERS.includes(tier)){button.disabled=true;button.textContent='Choose a plan';return}
-      const price=plan['price_'+planBillingPeriod]; button.disabled=false; button.textContent='Continue with '+(plan.name||tier)+' · $'+price+'/'+(planBillingPeriod==='annual'?'yr':'mo'); if(focusCard){const card=document.querySelector('#plan-options .setup-plan-card[data-tier="'+CSS.escape(tier)+'"]');if(card)card.focus()}
+      const plan=cloudConfig&&cloudConfig.plans&&cloudConfig.plans[tier],button=document.getElementById('plan-continue'); if(!plan||planLocked(tier)){button.disabled=true;button.textContent='Choose a plan';return}
+      const price=plan['price_'+planBillingPeriod]; button.disabled=!planAccepted(tier); button.textContent='Continue with '+(plan.name||tier)+' · $'+price+'/'+(planBillingPeriod==='annual'?'yr':'mo'); if(focusCard){const card=document.querySelector('#plan-options .setup-plan-card[data-tier="'+CSS.escape(tier)+'"]');if(card)card.focus()}
     }
-    function continueSelectedPlan() { const plan=cloudConfig&&cloudConfig.plans&&cloudConfig.plans[selectedPlanTier]; if(!plan||COMING_SOON_TIERS.includes(selectedPlanTier))return; const price=plan['price_'+planBillingPeriod]; startCheckout(selectedPlanTier+'_'+planBillingPeriod,plan.name||selectedPlanTier,price,planBillingPeriod); }
+    function continueSelectedPlan() { const plan=cloudConfig&&cloudConfig.plans&&cloudConfig.plans[selectedPlanTier]; if(!plan||!planAccepted(selectedPlanTier))return; const price=plan['price_'+planBillingPeriod]; startCheckout(selectedPlanTier+'_'+planBillingPeriod,plan.name||selectedPlanTier,price,planBillingPeriod); }
     function showPlanPicker() {
       if (checkoutLaunched) return;
       cancelCheckoutLoad();
@@ -2248,13 +2274,13 @@
       showSubscriptionRequired();
     }
     async function startCheckout(planKey, planLabel, price, billing) {
-
-
-      if (COMING_SOON_TIERS.includes((planKey || '').split('_')[0])) return;
-
-
-
-
+      
+      
+      if (!planAccepted(planTier(planKey))) return;
+      
+      
+      
+      
       if (activationPollTimer) {
         if (await isSubscriptionActive()) {
           stopActivationPolling();
@@ -2271,8 +2297,8 @@
       checkoutLaunched = false;
       hideAll();
       document.getElementById('state-payment').classList.remove('hidden');
-
-
+      
+      
       document.getElementById('promo-box').classList.add('hidden');
       document.getElementById('promo-reveal').classList.remove('hidden');
       document.getElementById('promo-input').value = '';
@@ -2293,32 +2319,32 @@
         submit.textContent = 'Continue to secure payment';
         return;
       }
-
-
+      
+      
       await prepareHostedCheckout('');
     }
 
-
+    
     let appliedPromo = '';
     let checkoutRequestGeneration = 0;
     let checkoutAbortController = null;
     let checkoutLoading = false;
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     let hostedLaunchUrl = null;
     let hostedFlowId = null;
 
@@ -2329,8 +2355,8 @@
       }
       checkoutAbortController = null;
       checkoutLoading = false;
-
-
+      
+      
       hostedLaunchUrl = null;
       hostedFlowId = null;
       const manual = document.getElementById('payment-manual-launch');
@@ -2347,18 +2373,18 @@
     }
 
     const PAYMENT_RECOVERY_KEY = 'roamiq_payment_recovery_v2';
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
     const PAYMENT_RECOVERY_LEGACY_KEY = 'roamiq_payment_recovery_v1';
     const PAYMENT_RECOVERY_MAX_AGE_MS = 48 * 60 * 60 * 1000;
 
-
-
-
+    
+    
+    
     function loadPaymentRecovery() {
       try {
         let raw = localStorage.getItem(PAYMENT_RECOVERY_KEY);
@@ -2394,8 +2420,8 @@
 
     function clearPaymentRecovery() {
       try { localStorage.removeItem(PAYMENT_RECOVERY_KEY); } catch (e) {}
-
-
+      
+      
       stopActivationPolling();
     }
 
@@ -2413,9 +2439,9 @@
       const panel = document.getElementById('state-payment');
       panel.classList.remove('hidden');
       if (pendingPlan) renderPaymentHeader();
-
-
-
+      
+      
+      
       recoveryAllowsStartOver = true;
       activationRunningLong = false;
       activationTitle = 'Checking your last payment';
@@ -2426,14 +2452,14 @@
 
     function money(cents) {
       const n = Number(cents);
-
+      
       if (!Number.isFinite(n)) return 'Unavailable';
       return '$' + (n / 100).toFixed(2);
     }
 
-
-
-
+    
+    
+    
     function markPromoCheckFailed(requestedPromo) {
       if (!requestedPromo || requestedPromo === appliedPromo) return;
       const msg = document.getElementById('promo-msg');
@@ -2441,8 +2467,8 @@
       msg.textContent = "Couldn't check that code. Try again.";
     }
 
-
-
+    
+    
     function renderPromoResult(pricing) {
       const msg = document.getElementById('promo-msg');
       if (!pricing) { msg.textContent = ''; return; }
@@ -2463,11 +2489,11 @@
       msg.textContent = '';
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     const PAYMENT_TRUST_CARD = 'Stripe collects your card and billing address on its own secure page. Card details never touch your system.';
     const PAYMENT_TRUST_NO_CARD = 'Your promo code covers this plan, so Stripe only asks for your billing address on its own secure page. No card needed.';
     function setPaymentTrust(cardFree) {
@@ -2490,8 +2516,8 @@
 
       let html = row(`${rqEsc(name)} plan, billed ${annual ? 'annually' : 'monthly'}`, money(pricing.original_cents));
 
-
-
+      
+      
       const monthly = Number(plan.price_monthly);
       if (annual && Number.isFinite(monthly)) {
         const saveCents = Math.round(monthly * 12 * 100) - pricing.original_cents;
@@ -2500,21 +2526,21 @@
         }
       }
       if (pricing.applied_promo_code && pricing.discounted_cents < pricing.original_cents) {
-
-
+        
+        
         html += row(
           'Promo ' + rqEsc(pricing.applied_promo_code) + (pricing.discount_display ? ' (' + rqEsc(pricing.discount_display) + ')' : ''),
           '-' + money(pricing.original_cents - pricing.discounted_cents),
           'var(--success)'
         );
       }
-
-
-
-
+      
+      
+      
+      
       const taxCents = Number(pricing.tax_cents);
-
-
+      
+      
       const taxKnown = pricing.tax_cents !== null && pricing.tax_cents !== undefined
         && Number.isFinite(taxCents);
       if (taxKnown && taxCents > 0) html += row('Sales tax', money(taxCents));
@@ -2557,8 +2583,8 @@
       return (key || '').split('_')[0];
     }
 
-
-
+    
+    
     function renderPaymentHeader() {
       const tier = planTier(pendingPlan.key);
       const plan = (cloudConfig && cloudConfig.plans && cloudConfig.plans[tier]) || {};
@@ -2585,9 +2611,9 @@
       }
     }
 
-
-
-
+    
+    
+    
     async function switchPaymentBilling(period) {
       if (checkoutLaunched || checkoutLoading || !pendingPlan || pendingPlan.billing === period) return;
       const tier = planTier(pendingPlan.key);
@@ -2611,14 +2637,19 @@
       await prepareHostedCheckout(code);
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     async function prepareHostedCheckout(promoCode) {
       if (checkoutLaunched || !pendingPlan) return;
       const requestedPlan = { ...pendingPlan };
+      const tier = planTier(requestedPlan.key);
+      if (!planAccepted(tier)) {
+        showPlanPicker();
+        return;
+      }
       const requestedPromo = promoCode || '';
       const generation = ++checkoutRequestGeneration;
       if (checkoutAbortController) {
@@ -2629,8 +2660,8 @@
       hostedLaunchUrl = null;
       hostedFlowId = null;
       document.getElementById('payment-manual-launch').classList.add('hidden');
-
-
+      
+      
       renderOrderSummary(null);
       setCheckoutControlsDisabled(true);
 
@@ -2640,9 +2671,10 @@
 
       try {
         await ensureCloudOrigin();
-
-
-
+        
+        
+        
+        if (signal.aborted || !planAccepted(tier)) return;
         const resp = await fetch(CLOUD_ORIGIN + '/api/checkout/session', {
           method: 'POST',
           signal,
@@ -2652,6 +2684,7 @@
           },
           body: JSON.stringify({
             plan: requestedPlan.key,
+            ...(aiPlan(tier) ? { ai_enrollment_version: AI_ENROLLMENT_VERSION } : {}),
             ...(requestedPromo ? { promo_code: requestedPromo } : {}),
           }),
         });
@@ -2663,16 +2696,16 @@
           showAuth();
           return;
         }
-
-
-
+        
+        
+        
         if (resp.status === 409 && data && data.code === 'already_subscribed') {
           const status = data.subscription && data.subscription.status;
           if (status === 'active' || status === 'trialing') {
             clearPaymentRecovery();
-
-
-
+            
+            
+            
             const ownedTier = data.subscription && data.subscription.tier;
             const ownedPlan = ownedTier && cloudConfig && cloudConfig.plans
               ? cloudConfig.plans[ownedTier] : null;
@@ -2682,9 +2715,9 @@
             showSubscriptionSuccess();
             return;
           }
-
-
-
+          
+          
+          
           showFieldError('payment-error', "You already have a ROAMiQ Cloud subscription, but its last payment didn't go through. Update your card in ROAMiQ Cloud billing to reactivate it.");
           submitBtn.disabled = true;
           submitBtn.textContent = 'Subscription needs attention';
@@ -2701,12 +2734,12 @@
         renderPromoResult(data.pricing);
         renderOrderSummary(data.pricing);
 
-
-
-
+        
+        
+        
         if (!/^https:\/\//i.test(String(data.launch_url))) {
-
-
+          
+          
           showFieldError('payment-error', 'Checkout is misconfigured. Contact support@roamiq.com.');
           submitBtn.disabled = true;
           submitBtn.textContent = 'Payment unavailable';
@@ -2755,26 +2788,26 @@
       document.querySelectorAll('.logo, #setup-shell > .setup-stepper').forEach(element => {
         element.inert = !!inert;
       });
-
-
-
-
+      
+      
+      
+      
       const footer = document.getElementById('session-footer');
       if (footer) footer.inert = !!inert && !keepFooter;
     }
 
     function showPaymentOverlay(title, sub, step, opts = {}) {
       const showRetry = !!opts.showRetry;
-
-
-
+      
+      
+      
       const keepFooter = opts.keepFooter !== undefined ? !!opts.keepFooter : showRetry;
       setSetupNavigationLocked(true);
       const overlay = document.getElementById('payment-overlay');
       if (overlay.classList.contains('hidden')) paymentOverlayPreviousFocus = document.activeElement;
       setPaymentSurfaceInert(true, keepFooter);
       const retry = document.getElementById('payment-activation-retry');
-
+      
       document.getElementById('payment-recovery-cancel').classList.add('hidden');
       overlay.classList.remove('hidden');
       document.getElementById('payment-overlay-title').textContent = title;
@@ -2801,9 +2834,9 @@
       paymentOverlayPreviousFocus = null;
       requestAnimationFrame(() => { try { if (target) target.focus({ preventScroll: true }); } catch (e) {} });
     }
-
-
-
+    
+    
+    
     let existingSubscriptionLabel = null;
 
     function showSubscriptionSuccess() {
@@ -2819,37 +2852,37 @@
       }
       panel.classList.remove('hidden');
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     async function resumeClaimAfterPayment() {
       await showSubdomain();
     }
 
-
-
+    
+    
     let launchInFlight = false;
-
-
-
-
+    
+    
+    
+    
     let checkoutLaunched = false;
 
-
-
-
-
-
+    
+    
+    
+    
+    
     function launchHostedCheckout(event) {
       event.preventDefault();
       if (launchInFlight || checkoutLaunched || checkoutLoading) return;
@@ -2869,27 +2902,27 @@
 
       let opened = null;
       try {
-
-
-
-
+        
+        
+        
+        
         opened = window.open(hostedLaunchUrl, '_blank');
-
-
-
-
+        
+        
+        
+        
         if (opened) { try { opened.opener = null; } catch (e) {} }
       } catch (e) {
         opened = null;
       }
 
       if (!opened) {
-
-
-
+        
+        
+        
         launchInFlight = false;
-
-
+        
+        
         document.getElementById('payment-manual-link').href = hostedLaunchUrl;
         document.getElementById('payment-manual-launch').classList.remove('hidden');
         showFieldError('payment-error', 'Your browser blocked the payment window.');
@@ -2899,22 +2932,22 @@
       noteHostedLaunch();
     }
 
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
     let manualLaunchArmed = false;
     function handleManualLaunchClick() {
       if (checkoutLaunched) return;
       manualLaunchArmed = true;
-
-
-
+      
+      
+      
       setTimeout(() => { if (manualLaunchArmed) noteHostedLaunch(); }, 4000);
     }
 
@@ -2924,21 +2957,21 @@
     }
     window.addEventListener('blur', onForegroundLost);
 
-
-
+    
+    
     function noteHostedLaunch() {
       if (checkoutLaunched) return;
       launchInFlight = false;
       manualLaunchArmed = false;
       checkoutLaunched = true;
-
+      
       const manualLink = document.getElementById('payment-manual-link');
       if (manualLink) manualLink.href = '#';
       recoveryAllowsStartOver = true;
       activationTitle = ACTIVATION_TITLE_DEFAULT;
       activationRunningLong = false;
-
-
+      
+      
       persistPaymentRecovery();
       setCheckoutControlsDisabled(true);
       renderActivationWaiting();
@@ -2960,36 +2993,36 @@
       showSubscriptionSuccess();
     }
 
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     const ACTIVATION_TITLE_DEFAULT = 'Waiting for your payment';
     const ACTIVATION_FAST_EVERY_MS = 3000;
     const ACTIVATION_FAST_FOR_MS = 30000;
     const ACTIVATION_SLOW_EVERY_MS = 10000;
-
+    
     const ACTIVATION_SLOW_COPY_AFTER_MS = 90000;
-
-
+    
+    
     const ACTIVATION_GIVE_UP_AFTER_MS = 5 * 60 * 1000;
 
     let activationTitle = ACTIVATION_TITLE_DEFAULT;
-
-
+    
+    
     let recoveryAllowsStartOver = false;
     let activationPollTimer = null;
     let activationPollStartedAt = 0;
     let activationRunningLong = false;
-
-
+    
+    
     let activationPollWhere = 'overlay';
     let resumeCheckInFlight = false;
 
@@ -3015,8 +3048,8 @@
       document.getElementById('payment-recovery-cancel').classList.remove('hidden');
     }
 
-
-
+    
+    
     function renderActivationWaiting() {
       checkoutLaunched = true;
       showPaymentOverlay(
@@ -3024,16 +3057,16 @@
         activationRunningLong
           ? 'Still waiting. If you finished paying, your plan activates on its own and you will not be charged twice.'
           : 'Finish checkout in the payment window. This page updates by itself.',
-
-
+        
+        
         'paying',
         { keepFooter: true },
       );
       revealStartOver();
     }
 
-
-
+    
+    
     function renderActivationStalled() {
       showPaymentOverlay(
         activationTitle,
@@ -3044,8 +3077,8 @@
       revealStartOver();
     }
 
-
-
+    
+    
     function startActivationPolling(where) {
       stopActivationPolling();
       if (SIMULATE_SETUP) return;
@@ -3083,11 +3116,11 @@
     }
 
     function cancelPaymentRecovery() {
-
-
-
-
-
+      
+      
+      
+      
+      
       recoveryAllowsStartOver = false;
       activationTitle = ACTIVATION_TITLE_DEFAULT;
       activationRunningLong = false;
@@ -3099,7 +3132,7 @@
       startActivationPolling('picker');
     }
 
-
+    
     async function resumeSubscriptionActivation() {
       if (!checkoutLaunched || activationPollTimer) return;
       activationRunningLong = true;
@@ -3107,25 +3140,25 @@
       startActivationPolling('overlay');
     }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     function activationWaitIsLive() {
       if (!checkoutLaunched && activationPollWhere !== 'picker') return false;
-
-
-
-
+      
+      
+      
+      
       if (activationPollWhere === 'picker') {
         const picker = document.getElementById('state-plan-picker');
         return !!picker && !picker.classList.contains('hidden');
@@ -3151,11 +3184,11 @@
           }
           return;
         }
-
-
-
-
-
+        
+        
+        
+        
+        
         stopActivationPolling();
         activationRunningLong = true;
         if (where === 'overlay') renderActivationWaiting();
@@ -3169,14 +3202,14 @@
       if (document.visibilityState !== 'visible') return;
       void refreshActivationOnResume();
     });
-
-
+    
+    
     window.addEventListener('focus', () => { void refreshActivationOnResume(); });
 
     async function finishSubscriptionActivation() {
       stopActivationPolling();
-
-
+      
+      
       checkoutLaunched = false;
       manualLaunchArmed = false;
       clearPaymentRecovery();
@@ -3204,7 +3237,7 @@
       }
 
       try {
-
+        
         const chResp = await fetch(CLOUD_ORIGIN + '/api/auth/mfa/challenge', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + authJwt },
@@ -3217,7 +3250,7 @@
           return;
         }
 
-
+        
         const vResp = await fetch(CLOUD_ORIGIN + '/api/auth/mfa/verify', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + authJwt },
@@ -3233,8 +3266,8 @@
         authJwt = vData.access_token;
         sessionStorage.setItem('roamiq_jwt', authJwt);
         mfaPending = null;
-
-
+        
+        
         startPairing();
       } catch (e) {
         showFieldError('mfa-error', 'Network error. Try again.');
@@ -3253,7 +3286,7 @@
       const title = document.getElementById('auth-title');
       const pwd = document.getElementById('auth-password');
       const isSignin = mode === 'signin';
-
+      
       signin.classList.toggle('active', isSignin);
       signup.classList.toggle('active', !isSignin);
       signin.setAttribute('aria-selected', String(isSignin));
@@ -3264,8 +3297,8 @@
         submit.textContent = 'Sign In';
         title.textContent = 'Sign in';
         pwd.autocomplete = 'current-password';
-
-
+        
+        
         pwd.removeAttribute('minlength');
       } else {
         submit.textContent = 'Create Account';
@@ -3273,9 +3306,9 @@
         pwd.autocomplete = 'new-password';
         pwd.setAttribute('minlength', '8');
       }
-
-
-
+      
+      
+      
       if (switched) {
         pwd.value = '';
         pwd.type = 'password';
@@ -3286,8 +3319,8 @@
       hideError('auth-error');
     }
 
-
-
+    
+    
     function authTabKeydown(e) {
       const tabs = [document.getElementById('tab-signin'), document.getElementById('tab-signup')];
       const idx = tabs.indexOf(document.activeElement);
@@ -3327,24 +3360,24 @@
     let oauthPopup = null;
     let oauthPollAbort = null;
 
+    
+    
+    
+    
+    
+    
+    
 
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
     const OAUTH_HANDOFF_TIMEOUT_MS = 8 * 1000;
-
+    
     const OAUTH_PROBE_TIMEOUT_MS = 15 * 1000;
 
-
-
-
+    
+    
+    
     function oauthFetchJson(url, options, ms) {
       const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
       let timer = null;
@@ -3360,25 +3393,25 @@
       return Promise.race([read, timedOut]).then(d => { clearTimeout(timer); return d; });
     }
 
-
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     const OAUTH_PROBED_PROVIDERS = { apple: 'Sign in with Apple' };
     const oauthProviderAvailable = {};
     const oauthProbeFetch = {};
-
-
-
-
+    
+    
+    
+    
     let oauthProvidersFromCloud = false;
 
     function refreshOAuthProviderStatus(provider) {
@@ -3387,8 +3420,8 @@
       const run = oauthFetchJson(BASE + 'api/oauth-provider-status?provider=' + encodeURIComponent(provider), {}, OAUTH_PROBE_TIMEOUT_MS)
         .then(d => {
           oauthProbeFetch[provider] = null;
-
-
+          
+          
           if (!oauthProvidersFromCloud && d && (d.available === true || d.available === false)) {
             setOAuthProviderAvailable(provider, d.available);
           }
@@ -3398,62 +3431,62 @@
       return run;
     }
 
-
+    
     function setOAuthProviderAvailable(provider, value) {
       oauthProviderAvailable[provider] = value;
       const btn = document.getElementById('btn-oauth-' + provider);
       if (btn) btn.classList.toggle('hidden', value !== true);
     }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     const OAUTH_HANDOFF_MAX_AGE_MS = 5 * 60 * 1000;
-
-
+    
+    
     const OAUTH_RECHECK_MIN_MS = 15 * 1000;
     const OAUTH_ONE_MOMENT = 'One moment — try again.';
-
+    
     const OAUTH_UNREACHABLE = "Can't reach ROAMiQ Cloud right now — try again in a moment.";
     let oauthNextHandoff = null;   
     let oauthHandoffFetch = null;
     let oauthLastPrepareAt = 0;
-
-
+    
+    
     let oauthVerifierSeen = false;
 
-
-
+    
+    
     function oauthHandoffStale(h) {
       return !h || Date.now() - h.at > OAUTH_HANDOFF_MAX_AGE_MS;
     }
 
     function prepareOAuthHandoff() {
       if (SIMULATE_SETUP) {
-
+        
         Object.keys(OAUTH_PROBED_PROVIDERS).forEach(p => setOAuthProviderAvailable(p, true));
         return Promise.resolve(null);
       }
@@ -3463,13 +3496,13 @@
         .then(d => {
           oauthHandoffFetch = null;
           if (!d || typeof d !== 'object' || (d.verifier !== true && d.verifier !== false)) {
-
-
-
-
-
-
-
+            
+            
+            
+            
+            
+            
+            
             if (oauthHandoffStale(oauthNextHandoff)) oauthNextHandoff = null;
             if (!oauthProvidersFromCloud) refreshOAuthProviderStatus('apple');
             notifyOAuthSettled();
@@ -3486,7 +3519,7 @@
             && /^[a-f0-9-]{8,64}$/.test(d.session_id || '')
             && /^[A-Za-z0-9._~-]{43,128}$/.test(d.handoff_verifier || '')
             && /^[A-Za-z0-9_-]{43}$/.test(d.handoff_challenge || '');
-
+          
           if (bound) oauthVerifierSeen = true;
           else if (d.verifier === false) oauthVerifierSeen = false;
           oauthNextHandoff = bound
@@ -3498,14 +3531,14 @@
       return oauthHandoffFetch;
     }
 
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
     function ensureOAuthHandoff({ resume = false } = {}) {
       if (!CLOUD_ORIGIN) return;
       const now = Date.now();
@@ -3514,7 +3547,7 @@
       if (unconfirmed || oauthHandoffStale(oauthNextHandoff)) prepareOAuthHandoff();
     }
 
-
+    
     function oauthClickState(provider) {
       const label = OAUTH_PROBED_PROVIDERS[provider];
       const available = label ? oauthProviderAvailable[provider] : true;
@@ -3524,32 +3557,32 @@
       const pair = oauthHandoffStale(oauthNextHandoff) ? null : oauthNextHandoff;
       if (pending && (!pair || available !== true)) return { message: OAUTH_ONE_MOMENT, refresh: false };
       if (available !== true) return { message: unavailable, refresh: true };
-
-
+      
+      
       if (oauthNextHandoff && !pair) return { message: OAUTH_ONE_MOMENT, refresh: true };
-
-
+      
+      
       if (oauthVerifierSeen && !(pair && pair.bound)) return { message: OAUTH_ONE_MOMENT, refresh: true, unbound: true };
       return { message: null, refresh: false };
     }
 
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
     function oauthClickRefusal(provider) {
       const state = oauthClickState(provider);
       if (state.refresh) prepareOAuthHandoff();
       return state.message;
     }
 
-
-
-
-
+    
+    
+    
+    
     let oauthReadyWaiter = null;
     function whenOAuthClickReady(provider, cb) {
       oauthReadyWaiter = { provider, cb };
@@ -3558,9 +3591,9 @@
       const waiter = oauthReadyWaiter;
       if (!waiter) return;
       const state = oauthClickState(waiter.provider);
-
-
-
+      
+      
+      
       if (state.unbound) {
         oauthReadyWaiter = null;
         try { waiter.cb(OAUTH_UNREACHABLE); } catch (e) {}
@@ -3574,11 +3607,11 @@
       try { waiter.cb(state.message); } catch (e) {}
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     function takeOAuthHandoff() {
       const h = oauthHandoffStale(oauthNextHandoff) ? null : oauthNextHandoff;
       oauthNextHandoff = null;
@@ -3594,11 +3627,11 @@
       return { sessionId: newOAuthSessionId(), start: '', verifier: null };
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     async function readOAuthPollResponse(resp) {
       let d = null;
       try { d = await resp.json(); } catch (e) { d = null; }
@@ -3611,12 +3644,12 @@
       return { data: d };
     }
 
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
     const OAUTH_CLOUD_REFUSALS = [
       "We couldn't verify your sign-in. Try again.",
       "We couldn't finish signing you in. Try again.",
@@ -3631,11 +3664,11 @@
       if (OAUTH_CLOUD_REFUSALS.includes(text)) return text;
       return 'Sign-in failed: ' + text;
     }
+    
 
-
-
-
-
+    
+    
+    
     function recheckOAuthOnResume() {
       const card = document.getElementById('state-auth');
       if (!card || card.classList.contains('hidden')) return;
@@ -3646,9 +3679,9 @@
     });
     window.addEventListener('focus', recheckOAuthOnResume);
 
-
-
-
+    
+    
+    
     function clearOAuthOneMoment(next) {
       const el = document.getElementById('auth-error');
       if (!el || el.classList.contains('hidden') || el.textContent !== OAUTH_ONE_MOMENT) return;
@@ -3657,14 +3690,14 @@
     }
 
     function newOAuthSessionId() {
-
+      
       const bytes = new Uint8Array(16);
       crypto.getRandomValues(bytes);
       return Array.from(bytes).map(b => b.toString(16).padStart(2, '0')).join('');
     }
 
-
-
+    
+    
     function setOAuthWaiting(on) {
       const row = document.getElementById('oauth-waiting');
       if (row) row.classList.toggle('hidden', !on);
@@ -3694,48 +3727,48 @@
         showFieldError('auth-error', "Couldn't load the cloud configuration. Try again.");
         return;
       }
-
-
-
-
+      
+      
+      
+      
       const refusal = oauthClickRefusal(provider);
       if (refusal) {
         showFieldError('auth-error', refusal);
         if (refusal === OAUTH_ONE_MOMENT) whenOAuthClickReady(provider, clearOAuthOneMoment);
         return;
       }
-
+      
       if (oauthPollAbort) { try { oauthPollAbort.abort(); } catch (e) {} }
       oauthPollAbort = new AbortController();
 
       const handoff = takeOAuthHandoff();
       const sessionId = handoff.sessionId;
-
-
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
+      
+      
       const url = CLOUD_ORIGIN + '/auth/oauth-start?provider=' + encodeURIComponent(provider)
                 + '&session_id=' + sessionId
                 + (provider === 'apple' ? '' : '&prompt=select_account')
                 + handoff.start
-
-
-
-
-
-
+                
+                
+                
+                
+                
+                
                 + '&terms_accepted=1'
                 + (requestedMode === 'signup' ? '&mode=signup' : '');
       const w = 500, h = 700;
       const left = (window.screen.width - w) / 2;
       const top = (window.screen.height - h) / 2;
 
-
-
+      
+      
       try { if (oauthPopup && !oauthPopup.closed) oauthPopup.close(); } catch (e) {}
       const popupFeatures = `popup=yes,width=${w},height=${h},left=${left},top=${top},resizable=yes,scrollbars=yes`;
       oauthPopup = window.open(url, 'roamiq_oauth', popupFeatures);
@@ -3745,19 +3778,19 @@
         return;
       }
 
-
-
+      
+      
       setOAuthWaiting(true);
 
-
-
-
+      
+      
+      
       pollOAuthSession(sessionId, oauthPollAbort.signal, handoff.verifier);
     }
 
-
-
-
+    
+    
+    
     function fetchOAuthPoll(sessionId, verifier, signal) {
       if (verifier) {
         return fetch(CLOUD_ORIGIN + '/api/auth/oauth-poll', {
@@ -3773,11 +3806,11 @@
     async function pollOAuthSession(sessionId, signal, verifier = null) {
       const start = Date.now();
       try {
-
+      
       while (!signal.aborted && Date.now() - start < 5 * 60 * 1000) {
-
-
-
+        
+        
+        
         const interval = (Date.now() - start > 60 * 1000) ? 3000 : 1500;
         await new Promise(r => setTimeout(r, interval));
         if (signal.aborted) return;
@@ -3786,8 +3819,8 @@
           const answer = await readOAuthPollResponse(resp);
           if (signal.aborted) return;
           if (answer.fatal) {
-
-
+            
+            
             try { if (oauthPopup && !oauthPopup.closed) oauthPopup.close(); } catch (e) {}
             showAuth();
             showFieldError('auth-error', answer.fatal);
@@ -3797,8 +3830,8 @@
           const d = answer.data;
           if (!d.ready) continue;
           if (d.error) {
-
-
+            
+            
             try { if (oauthPopup && !oauthPopup.closed) oauthPopup.close(); } catch (e) {}
             showAuth();
             showFieldError('auth-error', oauthPollErrorMessage(d.error));
@@ -3811,7 +3844,7 @@
           }
           authJwt = d.access_token;
           sessionStorage.setItem('roamiq_jwt', authJwt);
-
+          
           try { if (oauthPopup && !oauthPopup.closed) oauthPopup.close(); } catch (e) {}
 
           if (d.mfa_required && d.mfa_factor_id) {
@@ -3819,35 +3852,35 @@
             showMfaChallengeCard();
             return;
           }
-
+          
           startPairing();
           return;
         } catch (e) {
           if (signal.aborted) return;
-
+          
         }
       }
-
-
-
-
-
+      
+      
+      
+      
+      
       const authCard = document.getElementById('state-auth');
       if (!signal.aborted && !authJwt && authCard && !authCard.classList.contains('hidden')) {
         showFieldError('auth-error', 'Sign-in timed out. Close the sign-in window and try again.');
       }
       } finally {
-
-
+        
+        
         setOAuthWaiting(false);
       }
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     function setButtonBusy(btn, busyLabel, restoreLabel) {
       if (!btn) return () => {};
       const wasDisabled = btn.disabled;
@@ -3897,7 +3930,7 @@
       const btn = document.getElementById('btn-confirm-submit');
       hideError('confirm-error');
       hideError('confirm-notice');
-
+      
       if (!/^[0-9]{6,10}$/.test(code)) {
         showFieldError('confirm-error', 'Enter the code from your email');
         return;
@@ -3917,7 +3950,7 @@
           showFieldError('confirm-error', data.error || 'That code is invalid or has expired');
           return;
         }
-
+        
         clearPendingConfirm();
         authJwt = data.access_token;
         sessionStorage.setItem('roamiq_jwt', authJwt);
@@ -3950,7 +3983,7 @@
           showFieldError('confirm-error', data.error || 'Could not resend - try again shortly');
           return;
         }
-
+        
         document.getElementById('confirm-code').value = '';
         showFieldError('confirm-notice', 'New code sent. Check your inbox.');
       } catch (e) {
@@ -3961,7 +3994,7 @@
       }
     }
 
-
+    
     function openLegal(event, path, title) {
       if (event) event.preventDefault();
       const origin = CLOUD_ORIGIN || 'https://cloud.roamiq.com';
@@ -3998,10 +4031,10 @@
         restoreButton(); return;
       }
 
-
-
-
-
+      
+      
+      
+      
       let handingOff = false;
 
       if (SIMULATE_SETUP) {
@@ -4017,9 +4050,9 @@
         await ensureCloudOrigin();
         const signingUp = authMode === 'signup';
         const path = signingUp ? '/api/auth/signup' : '/api/auth/login';
-
-
-
+        
+        
+        
         const body = signingUp
           ? { email, password, legal_accepted: true,
               marketing_opt_in: document.getElementById('auth-marketing').checked }
@@ -4031,7 +4064,7 @@
         });
         const data = await resp.json();
         if (!resp.ok) {
-
+          
           if (data.code === 'email_already_registered') {
             switchAuthTab('signin');
             document.getElementById('auth-email').value = email;
@@ -4044,9 +4077,9 @@
           return;
         }
         if (!data.access_token) {
-
-
-
+          
+          
+          
           handingOff = true;
           showEmailConfirm(email);
           return;
@@ -4060,9 +4093,9 @@
           showMfaChallengeCard();
           return;
         }
-
-
-
+        
+        
+        
         handingOff = true;
         startPairing();
       } catch (e) {
@@ -4073,17 +4106,17 @@
     }
 
     function showClaimOverlay(title, sub, step) {
-
-
-
-
+      
+      
+      
+      
       const claimBtn = document.getElementById('btn-claim-submit');
       const claimInput = document.getElementById('subdomain-input');
       if (claimBtn) claimBtn.disabled = true;
       if (claimInput) claimInput.readOnly = true;
-
-
-
+      
+      
+      
       document.getElementById('claim-overlay').classList.remove('hidden');
       document.getElementById('claim-overlay-title').textContent = title;
       document.getElementById('claim-overlay-sub').textContent = sub;
@@ -4116,9 +4149,9 @@
       return false;
     }
 
-
-
-
+    
+    
+    
     let claimInFlight = false;
     async function submitClaim(event) {
       event.preventDefault();
@@ -4172,8 +4205,8 @@
 
         let { resp, data } = await doClaim();
 
-
-
+        
+        
         if (resp.status === 400 && /pairing code/i.test(data.error || '')) {
           showClaimOverlay('Refreshing', 'Pairing code expired. Requesting a new one...', 'reserve');
           const ok = await refreshPairingCode();
@@ -4199,15 +4232,15 @@
           return;
         }
 
-
-
+        
+        
         showClaimOverlay('Provisioning tunnel', 'Setting up your secure Cloudflare tunnel...', 'tunnel');
         try { await fetch(BASE + 'api/poll-now', { method: 'POST' }); } catch (e) {  }
         polling = true;
         pollStatus();
         loadStatus();
-
-
+        
+        
       } catch (e) {
         hideClaimOverlay();
         showFieldError('claim-error', 'Network error. Try again.');
@@ -4218,21 +4251,21 @@
 
     function showFieldError(id, msg) {
       const el = document.getElementById(id);
-
-
-
+      
+      
+      
       el.setAttribute('role', 'alert');
-
-
+      
+      
       el.classList.remove('status-warning');
       el.classList.add('status-error');
       el.classList.remove('hidden');
       el.textContent = msg;
     }
 
-
-
-
+    
+    
+    
     function showFieldNotice(id, msg) {
       const el = document.getElementById(id);
       el.setAttribute('role', 'status');
@@ -4254,8 +4287,8 @@
       document.getElementById('tunnel-status-text').textContent = checking ? message : 'Waiting for ROAMiQ Cloud…';
       const bar = document.getElementById('tunnel-progress-bar');
       if (bar) bar.style.width = checking ? '50%' : '0%';
-
-
+      
+      
       let btn = document.getElementById('btn-paused-check');
       if (!btn) {
         btn = document.createElement('button');
@@ -4300,11 +4333,11 @@
       else { urlEl.style.display = 'none'; }
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     const HOME_REFRESH_MS = 60000;
     let _lastHomeRefresh = 0;
     function refreshHomeCards(force) {
@@ -4318,10 +4351,10 @@
       void renderPlanChip();
     }
 
-
-
-
-
+    
+    
+    
+    
     const RQ_BILLING_MONTHS = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'Jun.', 'Jul.', 'Aug.', 'Sep.', 'Oct.', 'Nov.', 'Dec.'];
 
     function rqBillingDate(value) {
@@ -4381,17 +4414,17 @@
 
     function showConnected(url, pendingRestart, restartReason) {
       document.body.classList.add('connected-dashboard');
-
-
-
-
-
+      
+      
+      
+      
+      
       const stateConnected = document.getElementById('state-connected');
       const alreadyConnected =
         stateConnected && !stateConnected.classList.contains('hidden');
 
-
-
+      
+      
       const inHashView = !!window.location.hash &&
         window.location.hash !== '#';
 
@@ -4408,30 +4441,30 @@
         relocateSettingsAccordion();
         stateConnected.classList.remove('hidden');           
 
-
+        
         switchTab('overview');
       }
-
-
+      
+      
       document.body.classList.add('connected-dashboard');
 
-
-
-
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
+      
+      
+      
       if (!inHashView && !SIMULATE_SETUP) {
         refreshHomeCards(!alreadyConnected);
       }
 
-
-
-
-
+      
+      
+      
+      
       if (!SIMULATE_SETUP) {
         polling = true;
         pollStatus(30000);
@@ -4445,10 +4478,10 @@
       }
     }
 
-
-
-
-
+    
+    
+    
+    
     let _shownError = null;
 
     function showError(error, logs, url, isPairingTimeout) {
@@ -4469,9 +4502,9 @@
         logsEl.style.display = 'none';
       }
 
-
-
-
+      
+      
+      
       const repairBtn = document.getElementById('btn-error-repair');
       const retryBtn = document.getElementById('btn-error-retry');
       if (repairBtn && retryBtn) {
@@ -4506,15 +4539,15 @@
         btn.textContent = 'Continue';
         return;
       }
-
-
-
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
+      
+      
+      
       if (!authJwt) {
         showAuth();
         btn.disabled = false;
@@ -4523,7 +4556,7 @@
       }
       btn.disabled = true;
       btn.textContent = 'Getting code...';
-
+      
       reclaimAttempted = false;
 
       try {
@@ -4534,7 +4567,7 @@
           lastPairingCode = data.code;
           polling = true;
           pollStatus();
-
+          
           if (authJwt) {
             showSubdomain();
           } else {
@@ -4550,12 +4583,12 @@
       }
     }
 
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
     let _pollIntervalMs = 3000;
     let _pollLoopActive = false;
     async function pollStatus(intervalMs) {
@@ -4570,7 +4603,7 @@
             const data = await resp.json();
             renderStatus(data);
           } catch (e) {
-
+            
           }
         }
       } finally {
@@ -4578,7 +4611,7 @@
       }
     }
 
-
+    
 
     async function restartHA() {
       const btn = document.getElementById('btn-restart');
@@ -4590,9 +4623,9 @@
         const data = await resp.json();
         if (data.ok) {
           document.getElementById('state-pending-restart').classList.add('hidden');
-
+          
           document.getElementById('state-restarting').classList.remove('hidden');
-
+          
           polling = true;
           pollStatus();
         } else {
@@ -4605,7 +4638,7 @@
       }
     }
 
-
+    
 
     async function triggerBackup() {
       const btn = document.getElementById('btn-backup');
@@ -4637,9 +4670,9 @@
       }
     }
 
-
-
-
+    
+    
+    
     const RESTORE_PHASE_LABELS = {
       queued: 'Queued. Waiting for the add-on to pick it up.',
       preflight: 'Checking the system is healthy',
@@ -4680,17 +4713,17 @@
         document.getElementById('restore-pct-text').textContent = pct + '%';
         document.getElementById('restore-bar').style.transform = 'scaleX(' + (pct / 100) + ')';
       } catch (e) {
-
+        
       }
     }
     setInterval(pollRestoreStatus, 5000);
     pollRestoreStatus();
 
-
-
-
-
-
+    
+    
+    
+    
+    
     let _backupPollActive = false;
     async function pollBackupStatus() {
       if (_backupPollActive) return;
@@ -4710,9 +4743,9 @@
         uploading: 'Uploading to cloud...',
       };
 
-
-
-
+      
+      
+      
       for (let i = 0; i < 1800; i++) {
         await new Promise(r => setTimeout(r, 2000));
         try {
@@ -4721,9 +4754,9 @@
 
           renderBackupWait(s);
           if (s.in_progress) {
-
-
-
+            
+            
+            
             let label = phaseLabels[s.phase] || 'Working...';
             if (s.phase === 'uploading' && s.upload_total_bytes) {
               const pct = s.upload_pct || 0;
@@ -4747,18 +4780,18 @@
             const btn = document.getElementById('btn-backup');
             btn.disabled = false;
             btn.textContent = 'Back up now';
-
-
-
+            
+            
+            
             refreshHomeCards(true);
             return;
           }
         } catch (e) {  }
       }
 
-
-
-
+      
+      
+      
       hideBackupMessages();
       showBackupError('This backup is taking unusually long. It may still finish on its own. Check the list in a few minutes before starting another one.');
       const btn = document.getElementById('btn-backup');
@@ -4817,31 +4850,31 @@
     function showToast(msg) {
       const toast = document.getElementById('toast');
       const txt = document.getElementById('toast-text');
-
-
+      
+      
       if (msg && txt) txt.textContent = msg;
       toast.classList.add('show');
       setTimeout(() => toast.classList.remove('show'), 4000);
     }
 
-
-
-
-
+    
+    
+    
+    
     let _rqSheetSeq = 0;
     let _rqSheetOpen = false;
     function rqSheet(opts) {
       return new Promise((resolve) => {
         const cancelVal = opts.input ? null : (opts.alert ? true : false);
-
-
-
-
+        
+        
+        
+        
         if (_rqSheetOpen) { resolve(cancelVal); return; }
         _rqSheetOpen = true;
-
-
-
+        
+        
+        
         try {
         const seq = ++_rqSheetSeq;
         const prevFocus = document.activeElement;
@@ -4889,9 +4922,9 @@
             body.textContent = opts.body;
           }
           card.appendChild(body);
-
-
-
+          
+          
+          
           card.setAttribute('aria-describedby', body.id);
         }
         let inputEl = null;
@@ -4934,9 +4967,9 @@
           if (e.key === 'Enter' && inputEl && document.activeElement === inputEl) {
             e.preventDefault(); done(inputEl.value); return;
           }
-
-
-
+          
+          
+          
           if (e.key === 'Tab') {
             const focusables = Array.from(card.querySelectorAll('button, input'));
             if (focusables.length === 0) return;
@@ -4951,8 +4984,8 @@
         document.addEventListener('keydown', onKey, true);
         scrim.onclick = (e) => { if (e.target === scrim) done(cancelVal); };
         document.body.appendChild(scrim);
-
-
+        
+        
         const initial = (opts.danger && cancelBtn && !inputEl) ? cancelBtn : (inputEl || ok);
         initial.focus();
         } catch (e) {
@@ -4988,8 +5021,8 @@
         if (s.last_backup) {
           document.getElementById('backup-last-time').textContent = rqRel(s.last_backup);
         } else {
-
-
+          
+          
           document.getElementById('backup-last-time').textContent = 'Never';
         }
         renderBackupWait(s);
@@ -5006,22 +5039,22 @@
       } catch (e) {  }
     }
 
-
-
-
-
+    
+    
+    
+    
     renderSessionFooter();
     loadStatus();
 
+    
+    
+    
+    
 
-
-
-
-
-
-
+    
+    
     function rqFmtBytes(n) {
-
+      
       if (n == null || isNaN(n) || n < 0) return '';
       if (n < 1024 * 1024) return (n / 1024).toFixed(0) + ' KB';
       if (n < 1024 * 1024 * 1024) return (n / 1024 / 1024).toFixed(1) + ' MB';
@@ -5107,19 +5140,19 @@
       return false;
     }
 
-
-
-
-
+    
+    
+    
+    
     function rqOpenExternal(event, url) {
       if (event && event.preventDefault) event.preventDefault();
-
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
+      
       try {
         const w = window.open(url, '_blank');
         if (w) { try { w.opener = null; } catch (e) {} return false; }
@@ -5129,40 +5162,40 @@
       return false;
     }
 
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
     function rqGoHash(event, hash) {
       if (event && event.preventDefault) event.preventDefault();
       try {
         if (window.location.hash === hash) {
-
+          
           renderView();
         } else {
           window.location.hash = hash;
         }
       } catch (e) {
-
+        
         renderView();
       }
       return false;
     }
 
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     function renderOverviewBackups(backups) {
       const title = document.getElementById('overview-backup-title');
       const meta = document.getElementById('overview-backup-meta');
@@ -5294,12 +5327,12 @@
       }
       renderBackupPanelRows();
     }
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
     let taRole = 'user';       
     let taHours = 8;
     let taCustom = false;      
@@ -5309,11 +5342,11 @@
     let taPollTimer = null;
     const taRevokePolls = {};
 
-
+    
     let taCustomMode = 'duration';  
     let taStepUnit = 'days';        
     let taStepN = 3;                
-
+    
     function taRoleCapHours() { return taRole === 'admin' ? 168 : 2160; }
 
     function taSelectRole(role) {
@@ -5322,9 +5355,9 @@
         const on = b.dataset.role === taRole;
         const isAdmin = b.dataset.role === 'admin';
         const accent = isAdmin ? '#f4b942' : 'var(--primary)';
-
-
-
+        
+        
+        
         b.style.background = on ? accent : 'transparent';
         b.style.color = on ? (isAdmin ? '#1a1300' : '#000') : 'var(--text)';
         b.style.borderColor = on ? accent : 'var(--border)';
@@ -5335,8 +5368,8 @@
         ? 'Full control: Admin can change settings, add-ons, users, and automations. Only grant this to someone you trust.'
         : 'User is the safest choice for most guests.';
       roleHint.style.color = taRole === 'admin' ? '#f4c35e' : 'var(--muted)';
-
-
+      
+      
       if (taCustom) {
         taClampStep();
         if (taCustomMode === 'date') {
@@ -5347,8 +5380,8 @@
       }
     }
 
-
-
+    
+    
     function taHighlightDurChip(activeKey) {
       document.querySelectorAll('#ta-duration .ta-dur-chip').forEach(b => {
         const on = b.dataset.custom
@@ -5370,16 +5403,16 @@
       taSetGrantEnabled(true);
     }
 
-
+    
     function taSelectCustom() {
       taCustom = true;
       document.getElementById('ta-custom-wrap').classList.remove('hidden');
       taHighlightDurChip('custom');
-
+      
       taSetMode('duration');
     }
 
-
+    
     function taSetMode(mode) {
       taCustomMode = (mode === 'date') ? 'date' : 'duration';
       document.querySelectorAll('#ta-mode-toggle .ta-mode-seg').forEach(b => {
@@ -5390,7 +5423,7 @@
       document.getElementById('ta-dur-mode').classList.toggle('hidden', taCustomMode !== 'duration');
       document.getElementById('ta-date-mode').classList.toggle('hidden', taCustomMode !== 'date');
       if (taCustomMode === 'date') {
-
+        
         const dt = document.getElementById('ta-custom-dt');
         dt.min = taLocalDtValue(new Date(Date.now() + 60000));
         dt.max = taLocalDtValue(new Date(Date.now() + taRoleCapHours() * 3600000));
@@ -5398,7 +5431,7 @@
       recompute();
     }
 
-
+    
     function taSetUnit(unit) {
       const prev = taStepUnit;
       taStepUnit = (unit === 'hours') ? 'hours' : 'days';
@@ -5407,12 +5440,12 @@
         b.style.background = on ? 'var(--primary)' : 'transparent';
         b.style.color = on ? '#000' : 'var(--text)';
       });
-
+      
       if (prev !== taStepUnit) taClampStep();
       recompute();
     }
 
-
+    
     function taStep(delta) {
       taStepN = (parseInt(document.getElementById('ta-step-n').value, 10) || 0) + delta;
       taClampStep();
@@ -5423,7 +5456,7 @@
       taClampStep();
       recompute();
     }
-
+    
     function taClampStep() {
       const capHours = taRoleCapHours();
       const maxN = (taStepUnit === 'days') ? Math.floor(capHours / 24) : capHours;
@@ -5432,17 +5465,17 @@
       document.getElementById('ta-step-n').value = String(taStepN);
     }
 
-
+    
     function taCustomChanged() { recompute(); }
 
-
+    
     function taLocalDtValue(d) {
       const p = n => String(n).padStart(2, '0');
       return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) +
              'T' + p(d.getHours()) + ':' + p(d.getMinutes());
     }
 
-
+    
     function taHumanize(hrs) {
       if (hrs >= 48) return (Math.round(hrs / 24 * 10) / 10) + ' days';
       if (hrs >= 24) { const d = Math.floor(hrs / 24), h = Math.round(hrs - d * 24); return h ? (d + 'd ' + h + 'h') : (d + ' day'); }
@@ -5450,15 +5483,15 @@
       return Math.max(1, Math.round(hrs * 60)) + ' minutes';
     }
 
-
+    
     function taSetGrantEnabled(on) {
       const btn = document.getElementById('ta-grant-btn');
       if (btn) { btn.disabled = !on; btn.style.opacity = on ? '' : '0.5'; }
     }
 
-
-
-
+    
+    
+    
     function recompute() {
       if (!taCustom) return null;
       const hint = document.getElementById('ta-custom-hint');
@@ -5518,16 +5551,16 @@
         errEl.classList.remove('hidden');
         return;
       }
-
-
+      
+      
       if (!/^\S+@\S+\.\S+$/.test(email)) {
         errEl.textContent = "That doesn't look like an email address. Check it for typos.";
         errEl.classList.remove('hidden');
         return;
       }
-
-
-
+      
+      
+      
       let durationHours = taHours;
       if (taCustom) {
         recompute();
@@ -5538,10 +5571,10 @@
         }
         durationHours = taCustomHours;
       }
-
-
-
-
+      
+      
+      
+      
       const restoreGrantBtn = setButtonBusy(btn, 'Granting…', () => 'Create temporary login');
       let handedOff = false;
       try {
@@ -5552,26 +5585,26 @@
             email: email,
             access_type: taRole,
             duration_hours: durationHours,
-
+            
             password: password || null,
           }),
         });
-
-
-
+        
+        
+        
         if (!ok) {
           const msg = (body && (body.error || body.message)) || "Couldn't create the guest login. Try again.";
           errEl.textContent = msg;
           errEl.classList.remove('hidden');
           return;
         }
-
-
+        
+        
         taGrantId = (body && (body.grant_id || body.id ||
           (body.grant && (body.grant.grant_id || body.grant.id)))) || null;
         taGrantEmail = email;       
-
-
+        
+        
         handedOff = true;
         restoreGrantBtn();
         taShowCreds({ username: email });  
@@ -5584,8 +5617,8 @@
       }
     }
 
-
-
+    
+    
     function taShowCreds(cred) {
       document.getElementById('ta-form').classList.add('hidden');
       document.getElementById('ta-creds').classList.remove('hidden');
@@ -5602,23 +5635,23 @@
         pwWrap.classList.remove('hidden');
         pending.classList.add('hidden');
       } else {
-
+        
         if (!cred || !cred.username) document.getElementById('ta-cred-user').textContent = 'Provisioning…';
         pwWrap.classList.add('hidden');
         pending.classList.remove('hidden');
       }
     }
 
-
-
+    
+    
     function taStartCredPoll() {
       if (taPollTimer) clearInterval(taPollTimer);
       let tries = 0;
       taPollTimer = setInterval(async () => {
         tries++;
         const cred = await taFetchCred(taGrantId);
-
-
+        
+        
         taShowCreds({ username: taGrantEmail, password: cred && cred.password });
         if (cred && cred.password) { clearInterval(taPollTimer); taPollTimer = null; }
         void taRenderList();
@@ -5626,9 +5659,9 @@
       }, 2000);
     }
 
-
-
-
+    
+    
+    
     async function taFetchCred(grantId) {
       if (!grantId) return null;
       const { ok, body } = await rqFetch('api/temp-access/list');
@@ -5645,21 +5678,21 @@
       try {
         await navigator.clipboard.writeText(text);
       } catch (e) {
-
+        
         try {
           const ta = document.createElement('textarea');
           ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
           document.body.appendChild(ta); ta.select();
-
-
-
+          
+          
+          
           let copied = false;
           try { copied = document.execCommand('copy'); } finally { ta.remove(); }
           if (!copied) throw new Error('copy blocked');
         } catch (e2) {
-
-
-
+          
+          
+          
           try {
             if (el && typeof textOverride === 'string') el.textContent = text;
             const sel = window.getSelection();
@@ -5683,7 +5716,7 @@
       return true;
     }
 
-
+    
     function taReset() {
       if (taPollTimer) { clearInterval(taPollTimer); taPollTimer = null; }
       taGrantId = null;
@@ -5695,7 +5728,7 @@
       document.getElementById('ta-cred-user').textContent = 'Unavailable';
       document.getElementById('ta-cred-pw').textContent = 'Unavailable';
       document.getElementById('ta-custom-dt').value = '';
-
+      
       taCustomMode = 'duration';
       taStepUnit = 'days';
       taStepN = 3;
@@ -5705,17 +5738,17 @@
       void taRenderList();
     }
 
-
-
+    
+    
     const taPwShown = {};
-
-
+    
+    
     const taPwCache = {};
-
-
+    
+    
     const taPwPending = {};
-
-
+    
+    
     const taChpwOpen = {};
     const TA_PW_MASK = '••••••••';
 
@@ -5770,31 +5803,31 @@
     function taRenderList() {
       const host = document.getElementById('ta-list');
       if (!host) return Promise.resolve();
-
-
+      
+      
       if (Object.keys(taChpwOpen).some(k => taChpwOpen[k])) return Promise.resolve();
-
-
-
-
-
+      
+      
+      
+      
+      
       const _ae = document.activeElement;
       const _aeEditable = _ae && host.contains(_ae) &&
         (_ae.tagName === 'INPUT' || _ae.tagName === 'TEXTAREA' || _ae.isContentEditable);
       if (_aeEditable) return Promise.resolve();
-
-
-
+      
+      
+      
       const _refocusId = (_ae && host.contains(_ae) && _ae.id) ? _ae.id : null;
       return rqFetch('api/temp-access/list').then(({ ok, body }) => {
         if (!ok || !body || !Array.isArray(body.temp_users)) {
-
-
-
+          
+          
+          
           return;
         }
         const users = body.temp_users;
-
+        
         const activeUsers = users.filter(
           (user) => user.status !== 'revoking' && user.status !== 'failed');
         renderOverviewGuests(users);
@@ -5819,8 +5852,8 @@
           const expDate = expIso ? new Date(expIso) : null;
           const valid = expDate && !isNaN(expDate.getTime());
           const expLabel = valid ? ('expires ' + taExpiresIn(expDate)) : 'setting up…';
-
-
+          
+          
           const provisioning = !removing && !failed && (!u.username || !valid);
           const missing = (u.present_in_ha === false);
           if (u.password) taPwCache[gid] = u.password;
@@ -5842,8 +5875,8 @@
                       (provisioning ? taSpinner() : '') +
                       (missing && !failed ? '<span style="color:var(--error);">not in HA</span>' : '') +
                     '</div>' +
-
-
+                    
+                    
                     (failed
                       ? '<div style="font-size:11px;color:var(--error);margin-top:4px;word-break:break-word;">' +
                           rqEsc(u.last_error || 'Provisioning failed.') +
@@ -5859,8 +5892,8 @@
                 : '') +
             '</div>';
 
-
-
+          
+          
           if (!removing && !failed) {
             html += '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px;">' +
                 '<span style="font-size:11px;color:var(--muted);">pw</span>' +
@@ -5871,8 +5904,8 @@
                   : '') +
                 (u.status === 'active'
                   ? '<button type="button" id="ta-chg-' + rqEsc(gid) + '" onclick="taShowChangePw(\'' + rqEsc(gid) + '\')" class="rq-row-btn rq-row-btn--accent">Change</button>'
-
-
+                  
+                  
                   : '<span style="font-size:11px;color:var(--muted);" title="Available once access is active">Change unavailable</span>') +
               '</div>' +
               '<div id="ta-chpw-' + rqEsc(gid) + '" class="' + (taChpwOpen[gid] ? '' : 'hidden') + '" style="display:flex;gap:8px;align-items:center;margin-top:8px;">' +
@@ -5884,8 +5917,8 @@
         }
         html += '</div>';
         host.innerHTML = html;
-
-
+        
+        
         if (_refocusId) {
           const el = document.getElementById(_refocusId);
           if (el && el.focus) { try { el.focus(); } catch (e) {} }
@@ -5893,7 +5926,7 @@
       }).catch(() => {});
     }
 
-
+    
     async function updateTabCounts(guestCount) {
       if (typeof guestCount === 'number') {
         const g = document.getElementById('tab-count-guests');
@@ -5959,19 +5992,19 @@
             (body && (body.error || body.message)) || 'Something went wrong. Try again.');
           return;
         }
-
-
-
-
+        
+        
+        
+        
         showToast('Applying new password…');
         taChpwOpen[gid] = false;   
         taPwShown[gid] = true;
         taPwPending[gid] = pwBefore;   
         await taRenderList();
 
-
-
-
+        
+        
+        
         let tries = 0;
         const t = setInterval(async () => {
           tries++;
@@ -5997,7 +6030,7 @@
       }
     }
 
-
+    
     function taRoleBadge(role) {
       const admin = role === 'admin';
       const icon = admin
@@ -6007,7 +6040,7 @@
         + icon + (admin ? 'Admin' : 'User') + '</span>';
     }
 
-
+    
     function taSpinner() {
       return '<span class="spinner" aria-hidden="true" style="width:11px;height:11px;border-width:2px;"></span>'
         + '<span class="rq-sr-only">Working…</span>';
@@ -6060,15 +6093,15 @@
         }
       }, 2000);
     }
-
-
+    
+    
     let _localBackupsSig = null;
     async function renderLocalBackups() {
       const host = document.getElementById('local-backups');
       if (!host) return;
       const { ok, body } = await rqFetch('api/local_backups');
-
-
+      
+      
       if (!ok || !body || !Array.isArray(body.backups)) return;
       if (body.backups.length === 0) {
         if (_localBackupsSig !== '[]') {
@@ -6090,11 +6123,11 @@
         const slugEsc = rqEsc(b.slug);
         const restoreHash = '#restore/local/' + slugEsc;
         const created = b.created_at ? rqRel(b.created_at) : '';
-
-
-
-
-
+        
+        
+        
+        
+        
         const compareBtn = b.manifest_present
           ? '<button type="button" data-rq-slug="' + slugEsc + '" onclick="event.stopPropagation();rqLocalDiffToggle(this);" title="Compare to current" class="rq-row-btn rq-row-btn--accent">Diff</button>'
           : '';
@@ -6121,12 +6154,12 @@
       host.innerHTML = html;
     }
 
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
 
     async function rqLocalDeleteConfirm(btn) {
       const slug = btn && btn.dataset && btn.dataset.rqSlug;
@@ -6209,8 +6242,8 @@
       '</div>';
     }
 
-
-
+    
+    
     let _settingsLoaded = false;
     async function ensureSettingsLoaded() {
       if (_settingsLoaded) return;
@@ -6220,10 +6253,10 @@
     async function renderSettings(host) {
       host.innerHTML = '<p style="color:var(--muted);font-size:13px;">Loading…</p>';
       const { ok, body: cloudBody } = await rqFetch('api/cloud/retention');
-
-
-
-
+      
+      
+      
+      
       const cloudOk = !!(ok && cloudBody);
       const body = cloudBody || {};
       const policy = body.policy || {};
@@ -6234,12 +6267,12 @@
             '<p class="rq-eyebrow">Protection</p>' +
             (cloudOk
               ? (function () {
-
-
-
-
-
-
+                  
+                  
+                  
+                  
+                  
+                  
                   const preUpdateAvailable = tier === 'protect' || tier === 'genius';
                   const on = preUpdateAvailable && policy.pre_update_enabled;
                   return '<label class="settings-option' +
@@ -6277,8 +6310,8 @@
           '<section class="settings-group">' +
             '<p class="rq-eyebrow">Automatic backups</p>' +
             '<select id="rq-schedule" aria-label="How often automatic backups run" style="width:100%;padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);">' +
-
-
+              
+              
               '<option value="" selected hidden disabled>Loading…</option>' +
               '<option value="weekly">Once a week</option>' +
               '<option value="nightly">Every night</option>' +
@@ -6305,13 +6338,13 @@
             '<button class="btn btn-primary" id="rq-save-settings">Save settings</button>' +
           '</div>' +
         '</div>';
-
-
-
+      
+      
+      
       const rb = document.getElementById('rq-settings-retry');
       if (rb) rb.onclick = () => renderSettings(host);
-
-
+      
+      
       const modeSel = document.getElementById('rq-mode');
       const ccWrap = document.getElementById('rq-custom-count-wrap');
       if (modeSel) {
@@ -6320,8 +6353,8 @@
         };
       }
 
-
-
+      
+      
       try {
         const kl = await rqFetch('api/backup/keep-local');
         if (kl.ok && kl.body) {
@@ -6362,9 +6395,9 @@
         }
       } catch (e) {  }
       if (!scheduleLoaded) {
-
-
-
+        
+        
+        
         scheduleSelect.disabled = true;
         scheduleSelect.options[0].textContent = 'Not available right now';
         scheduleHint.style.color = 'var(--warn)';
@@ -6374,18 +6407,18 @@
       document.getElementById('rq-save-settings').onclick = async () => {
         const msg = document.getElementById('rq-settings-msg');
         msg.textContent = 'Saving…';
-
-
+        
+        
         msg.style.color = 'var(--muted)';
         let retentionOk = true;
         if (cloudOk) {
           const mode = modeSel.value;
           const payload = {
             mode,
-
-
-
-
+            
+            
+            
+            
             pre_update_enabled: document.getElementById('rq-pre-update').disabled
               ? !!policy.pre_update_enabled
               : document.getElementById('rq-pre-update').checked,
@@ -6410,7 +6443,7 @@
           });
           retentionOk = r.ok;
         }
-
+        
         let klOk = true;
         try {
           const klr = await rqFetch('api/backup/keep-local', {
@@ -6442,23 +6475,23 @@
         const allOk = retentionOk && klOk && scheduleOk;
         msg.textContent = allOk ? '✓ Saved' : 'Couldn\'t save. Try again.';
         msg.style.color = allOk ? 'var(--success)' : 'var(--error)';
-
-
-
+        
+        
+        
         if (allOk) setTimeout(() => { msg.textContent = ''; }, 2500);
       };
     }
 
-
-
-
-
-
+    
+    
+    
+    
+    
     const ROAMIQ_VIEWS = {};
     const ROAMIQ_VIEW_HOST_ID = 'roamiq-view-host';
 
-
-
+    
+    
     function openBackupsPanel(event) {
       if (event && event.preventDefault) event.preventDefault();
       history.replaceState(null, '', window.location.pathname + window.location.search);
@@ -6471,7 +6504,7 @@
     ROAMIQ_VIEWS.backups = function () {
       openBackupsPanel();
     };
-
+    
     ROAMIQ_VIEWS.backup = async function (host, params) {
       const id = params[0];
       const backNav = '<div class="detail-nav"><button type="button" class="detail-back" onclick="return openBackupsPanel(event);">&#8592; Cloud backups</button></div>';
@@ -6508,7 +6541,7 @@
         html += '<div style="margin-top:14px;padding:10px 12px;background:var(--warn-bg);border-radius:8px;font-size:11px;line-height:1.45;color:var(--warn);">Created automatically before a system or app update.</div>';
       }
 
-
+      
       html += '<div id="rq-whats-inside"></div>';
 
       const compareLiveHash = '#compare/live/' + rqEsc(b.id);
@@ -6573,15 +6606,15 @@
             showToast(b.pinned_at ? 'Backup unpinned' : 'Backup pinned');
             ROAMIQ_VIEWS.backup(host, params);
           } else if (act === 'download') {
-
-
-
-
-
-
-
-
-
+            
+            
+            
+            
+            
+            
+            
+            
+            
             btn.disabled = true;
             const prevLabel = btn.textContent;
             btn.textContent = 'Preparing…';
@@ -6594,8 +6627,8 @@
               note.classList.toggle('hidden', !text);
             };
             const restore = () => { btn.disabled = false; btn.textContent = prevLabel; setNote(''); };
-
-
+            
+            
             const startDownload = () => {
               btn.textContent = 'Downloading…';
               setNote('Your download has started. Check your browser’s downloads.');
@@ -6633,8 +6666,8 @@
               restore();
               const why = probe.body && (probe.body.detail || probe.body.error);
               if (probe.body && probe.body.error === 'cloud_update_needed' && CLOUD_ORIGIN) {
-
-
+                
+                
                 showToast('Opening your ROAMiQ Cloud backups…');
                 rqOpenExternal(null, CLOUD_ORIGIN + '/backups');
               } else {
@@ -6657,7 +6690,7 @@
         };
       });
 
-
+      
       void rqRenderWhatsInside(b.id);
     };
 
@@ -6667,11 +6700,11 @@
       const r = await rqFetch('api/cloud/backups/' + encodeURIComponent(backupId) + '/manifest');
       if (!r.ok || !r.body) return;
       if (r.body.unavailable) {
-
+        
         return;
       }
       const m = r.body.manifest || {};
-
+      
       const counts = [
         { key: 'integrations', label: 'Integrations' },
         { key: 'automations',  label: 'Automations'  },
@@ -6698,7 +6731,7 @@
           '</div>' +
         '</section>';
     }
-
+    
     ROAMIQ_VIEWS['compare-pick'] = async function (host, params) {
       const baseId = params[0];
       const backNav = '<div class="detail-nav"><button type="button" class="detail-back" onclick="return openBackupsPanel(event);">&#8592; Cloud backups</button></div>';
@@ -6732,7 +6765,7 @@
       }
       host.innerHTML = html + '</div>';
     };
-
+    
     function rqRenderDiff(diff) {
       const sections = [
         { key: 'integrations', label: 'Integrations' },
@@ -6752,9 +6785,9 @@
           '<div style="font-size:13px;font-weight:600;">System version</div>' +
           '<div style="font-family:monospace;font-size:12px;color:var(--muted);margin-top:2px;">' + rqEsc(diff.ha_core.from || '') + ' → ' + rqEsc(diff.ha_core.to || '') + '</div></div>';
       }
-
-
-
+      
+      
+      
       function fmtItem(id, labels) {
         const lbl = labels && labels[id];
         if (lbl && lbl !== id) {
@@ -6866,7 +6899,7 @@
         diffHost.innerHTML = rqRenderDiff(body.diff);
       }
     };
-
+    
     const RESTORE_PHASES_ORDER = [
       'queued', 'preflight', 'snapshotting', 'downloading',
       'extracting', 'applying', 'rebooting', 'verifying',
@@ -6884,9 +6917,9 @@
     const RESTORE_TERMINAL = ['succeeded', 'failed', 'cancelled', 'rolled_back'];
     const RESTORE_CANCELLABLE = ['queued', 'preflight', 'snapshotting', 'downloading', 'extracting'];
 
-
-
-
+    
+    
+    
     const RQ_RESTORE_CATEGORIES = ['automations', 'scripts', 'scenes', 'dashboards'];
     const RQ_CATEGORY_LABEL = {
       automations: 'Automations',
@@ -6894,14 +6927,14 @@
       scenes: 'Scenes',
       dashboards: 'Dashboards',
     };
-
-
-
+    
+    
+    
     const RQ_PER_ITEM_CATEGORIES = new Set(['dashboards', 'automations', 'scripts', 'scenes']);
 
     async function rqRestoreStartFlow(host, backupId, source = 'cloud') {
-
-
+      
+      
       const isLocal = source === 'local';
       const backNav = '<div class="detail-nav"><button type="button" class="detail-back" onclick="return openBackupsPanel(event);">&#8592; Cloud backups</button></div>';
 
@@ -6943,21 +6976,21 @@
           '</div>' +
         '</section>' +
       '</div>';
-
+      
       let mode = 'full';
       const picked = { automations: true, scripts: true, scenes: true, dashboards: true };
-
-
+      
+      
       const perItemPicks = {};            
       const expandedCategories = new Set();
       let manifest = null;
 
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
       const manifestUrl = isLocal
         ? 'api/local_backups/' + encodeURIComponent(backupId) + '/manifest'
         : 'api/cloud/backups/' + encodeURIComponent(backupId) + '/manifest';
@@ -6985,7 +7018,7 @@
       const metaHost = document.getElementById('rq-restore-meta');
       const createdHost = document.getElementById('rq-restore-created');
       const diffHost = document.getElementById('rq-restore-diff');
-
+      
       if (!titleHost || !metaHost || !createdHost || !diffHost) return;
       const backupLabel = backup
         ? (backup.label || backup.filename || (isLocal ? 'Local backup' : 'Cloud backup'))
@@ -7009,9 +7042,9 @@
         diffHost.innerHTML = '<p style="font-size:12px;color:var(--muted);">We couldn\'t calculate tracked changes. You can still review the restore scope before continuing.</p>';
       }
 
-
-
-
+      
+      
+      
       if (mr.ok && mr.body && mr.body.manifest && !mr.body.unavailable) {
         manifest = mr.body.manifest;
       }
@@ -7084,9 +7117,9 @@
               const allSelected = itemSet === undefined;
               for (const [id, meta] of Object.entries(manifest[cat])) {
                 const itemChecked = allSelected || itemSet.has(id);
-
-
-
+                
+                
+                
                 const label = (meta && (meta.title || meta.alias || meta.name)) || id;
                 html +=
                   '<label style="display:flex;gap:8px;cursor:pointer;font-size:12px;padding:3px 0;">' +
@@ -7144,13 +7177,13 @@
             const id = e.target.dataset.itemId;
             const checked = e.target.checked;
             const all = Object.keys(manifest[cat] || {});
-
-
+            
+            
             const base = perItemPicks[cat] === undefined
               ? new Set(all)
               : new Set(perItemPicks[cat]);
             if (checked) base.add(id); else base.delete(id);
-
+            
             if (base.size === all.length) {
               delete perItemPicks[cat];
             } else {
@@ -7162,14 +7195,14 @@
       }
 
       function updateConfirmBoxFraming() {
-
-
-
-
-
-
-
-
+        
+        
+        
+        
+        
+        
+        
+        
         const warn = document.getElementById('rq-confirm-warn');
         if (!warn) return;
         if (mode === 'selective') {
@@ -7237,9 +7270,9 @@
         }
       }
 
-
+      
       const _origRenderPicker = renderPicker;
-
+      
       renderPicker = function () { _origRenderPicker(); refreshBtnState(); };
       renderPicker();
 
@@ -7251,12 +7284,12 @@
         const skip = !document.getElementById('rq-snap').checked;
         const selection = buildSelection();
         if (isLocal) {
-
-
-
-
-
-
+          
+          
+          
+          
+          
+          
           const payload = {};
           if (selection) payload.selection = selection;
           if (skip) payload.skip_pre_snapshot = true;
@@ -7294,13 +7327,13 @@
       };
     }
 
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
     let _localRestorePollHandle = null;
     function rqStopLocalRestorePoll() {
       if (_localRestorePollHandle) {
@@ -7319,31 +7352,31 @@
       rebooting: 'System restarting…',
       succeeded: 'Done',
       failed: 'Failed',
-
-
-
+      
+      
+      
       interrupted: 'Interrupted (outcome unknown)',
     };
     const LOCAL_TERMINAL_PHASES = new Set(['succeeded', 'failed', 'interrupted']);
 
     async function rqLocalRestoreShowProgress(host, slug) {
       rqStopLocalRestorePoll();
-
-
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
+      
+      
       const isFinished = (s) =>
         LOCAL_TERMINAL_PHASES.has(s.phase) || s.in_progress === false;
       const render = (s) => {
         const phase = s.phase || 'queued';
         const finished = isFinished(s);
-
-
-
+        
+        
+        
         const succeeded =
           s.result && s.result.status === 'succeeded' || phase === 'succeeded';
         const failed =
@@ -7369,10 +7402,10 @@
           const reloadFailed = (r.reload_failed && r.reload_failed.length)
             ? ' Reload failed for ' + r.reload_failed.join(', ') + '. Restart the system to apply those.'
             : '';
-
-
-
-
+          
+          
+          
+          
           const rebooted = phase === 'rebooting'
             ? ' The system has been restarted.'
             : '';
@@ -7395,8 +7428,8 @@
       const tick = async () => {
         const r = await rqFetch('api/local_restore_status');
         if (!r.ok || !r.body) {
-
-
+          
+          
           host.innerHTML = '<div class="card">' +
             '<p style="color:var(--muted);font-size:13px;">Addon is temporarily unreachable (likely HA is restarting). Retrying…</p>' +
             '</div>';
@@ -7438,8 +7471,8 @@
           '</h2>';
         if (!isTerminal) {
           html += '<div style="height:6px;background:var(--border);border-radius:999px;overflow:hidden;margin-top:14px;">' +
-
-
+            
+            
             '<div style="height:100%;width:' + pct + '%;background:var(--primary);"></div>' +
             '</div>' +
             '<p style="margin-top:8px;font-size:13px;">' + rqEsc(RESTORE_PHASE_LABEL[status] || status) + ' · ' + pct + '%</p>';
@@ -7502,17 +7535,17 @@
         return isTerminal;
       };
 
-
-
-
-
-
+      
+      
+      
+      
+      
       let _restoreUnreachableSince = 0;
       async function loadAndPoll() {
-
-
-
-
+        
+        
+        
+        
         let r;
         try {
           r = await rqFetch('api/cloud/restores/' + encodeURIComponent(jobId));
@@ -7526,8 +7559,8 @@
         }
 
         if (!r.ok || !r.body || !r.body.job) {
-
-
+          
+          
           if (!_restoreUnreachableSince) _restoreUnreachableSince = Date.now();
           const waited = Math.round((Date.now() - _restoreUnreachableSince) / 1000);
           host.innerHTML =
@@ -7563,7 +7596,7 @@
         return;
       }
       if (id === 'local') {
-
+        
         const slug = params[1];
         if (!slug) {
           host.innerHTML = '<div class="card"><div class="detail-nav"><a class="detail-back" href="#">← Overview</a></div><p>Missing local backup slug.</p></div>';
@@ -7575,7 +7608,7 @@
       await rqRestoreShowJob(host, id);
     };
 
-
+    
     ROAMIQ_VIEWS.restores = async function (host) {
       host.innerHTML = '<div class="card"><div class="detail-nav"><a class="detail-back" href="#">← Overview</a></div><h2 style="margin-top:8px;">Restore history</h2><div id="rq-restores-list" style="margin-top:14px;">Loading…</div></div>';
       const r = await rqFetch('api/cloud/restores');
@@ -7596,39 +7629,39 @@
       }).join('');
     };
 
-
+    
     ROAMIQ_VIEWS.settings = function () {
       history.replaceState(null, '', window.location.pathname + window.location.search);
       hideViewHost();
       switchTab('remote');
     };
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     function ensureViewHost() {
       let host = document.getElementById(ROAMIQ_VIEW_HOST_ID);
       if (!host) {
         host = document.createElement('div');
         host.id = ROAMIQ_VIEW_HOST_ID;
-
-
-
+        
+        
+        
         const container = document.querySelector('.container');
         const footer = document.getElementById('session-footer');
         if (container) {
@@ -7645,9 +7678,9 @@
         host.classList.add('hidden');
         host.innerHTML = '';
       }
-
-
-
+      
+      
+      
       RQ_HOME_CARD_IDS.forEach(id => {
         const el = document.getElementById(id);
         if (el && el.dataset.rqHidByView === '1') {
@@ -7657,9 +7690,9 @@
       });
     }
 
-
-
-
+    
+    
+    
     const RQ_HOME_CARD_IDS = ['state-connected', 'panel-overview', 'panel-remote', 'panel-backups', 'panel-guests', 'panel-connect-ai'];
 
     function hideHomeCards() {
@@ -7673,13 +7706,13 @@
     }
 
     function isConnected() {
-
-
-
-
-
-
-
+      
+      
+      
+      
+      
+      
+      
       const connected = document.getElementById('state-connected');
       if (!connected) return false;
       if (!connected.classList.contains('hidden')) return true;
@@ -7687,16 +7720,16 @@
     }
 
     function parseHash(hash) {
-
-
-
-
+      
+      
+      
+      
       const raw = (hash || '').replace(/^#\/?/, '');
       if (!raw) return { route: '', params: [] };
-
-
-
-
+      
+      
+      
+      
       const queryIdx = raw.indexOf('?');
       const pathPart = queryIdx >= 0 ? raw.substring(0, queryIdx) : raw;
       const [route, ...params] = pathPart.split('/');
@@ -7706,26 +7739,26 @@
     let _viewWaitTries = 0;
     let _viewWaitTimer = null;
     function renderView() {
-
-
-
+      
+      
+      
       if (_viewWaitTimer) { clearTimeout(_viewWaitTimer); _viewWaitTimer = null; }
       const { route, params } = parseHash(window.location.hash);
 
-
+      
       if (!route) {
         hideViewHost();
         return;
       }
 
-
-
-
-
-
+      
+      
+      
+      
+      
       if (!isConnected()) {
-
-
+        
+        
         if (!statusKnown && _viewWaitTries < 60) {
           _viewWaitTries++;
           _viewWaitTimer = setTimeout(renderView, 250);
@@ -7741,11 +7774,11 @@
       host.classList.remove('hidden');
       hideHomeCards();
 
-
-
-
-
-
+      
+      
+      
+      
+      
       try {
         window.scrollTo({ top: 0, behavior: 'auto' });
         host.scrollIntoView({ block: 'start', behavior: 'auto' });
@@ -7754,15 +7787,15 @@
       }
 
       if (handler) {
-
-
-
+        
+        
+        
         const renderedHash = window.location.hash;
         Promise.resolve()
           .then(() => handler(host, params))
           .catch((e) => {
-
-
+            
+            
             if (window.location.hash !== renderedHash) return;
             host.innerHTML = '<div class="card"><h2>Something went wrong</h2>' +
               '<p style="color:var(--muted);font-size:13px;margin-top:8px;">' +
@@ -7770,15 +7803,15 @@
               '<a href="#" class="btn btn-primary" style="text-decoration:none;text-align:center;">Back to home</a></div>';
           });
       } else {
-
+        
         history.replaceState(null, '', window.location.pathname + window.location.search);
         hideViewHost();
       }
     }
 
     window.addEventListener('hashchange', renderView);
-
-
+    
+    
     setTimeout(renderView, 50);
   </script>
   <script src="web/connect-ai.js"></script>
